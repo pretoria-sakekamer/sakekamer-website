@@ -48,7 +48,7 @@ export function AskTheChamber() {
     setOpen(false);
     if (ok) {
       setQ(''); setName(''); setContact('');
-      showToast({ title: 'Dankie! Ons het jou vraag ontvang.', body: "Binne 48 uur verbind ons jou met 'n lid wat kan help." });
+      showToast({ title: 'Dankie! Ons het jou vraag ontvang.', body: "Binne 48 uur sal die Sakekamer met jou kontak maak." });
     }
   };
 

@@ -92,7 +92,7 @@ There are 31 placeholders, matching the prototype one for one. Some repeat on th
 
 **New copy to review.** The prototype had no wording for these, so the developer wrote it. Please check it, since the rest of the copy is final.
 
-- Toast after Vra die Kamer: "Dankie! Ons het jou vraag ontvang." / "Binne 48 uur verbind ons jou met 'n lid wat kan help."
+- Toast after Vra die Kamer: "Dankie! Ons het jou vraag ontvang." / "Binne 48 uur sal die Sakekamer met jou kontak maak."
 - Toast after the newsletter sign-up: "Dankie! Jy is ingeteken." / "Die nuusbrief kom elke maand na jou inkassie."
 - Form error messages in `src/lib/forms.ts`, for example "Voer asseblief 'n geldige e-posadres in."
 - The 404 page: "Hierdie bladsy bestaan nie."
