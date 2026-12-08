@@ -122,3 +122,7 @@ There were 31 placeholders, matching the prototype one for one. Some repeat on t
 - **Artikelbuitebladsye** (`public/images/nuus/`): ses-pilare, vra-die-kamer, sakekollig.
 - **Foto's:** `event-1.jpg` op Lidmaatskap ("Waarom lid word") en `event-2.jpg` op Funksies. Albei is voorraadfoto's; vervang hulle met regte foto's van Sakekamer-funksies sodra daar is.
 - **Nuwe teks om te hersien:** Lidmaatskap "'n Handdruk kan 'n kliënt word." en die Funksies-onderskrif "Koffie-en-Kenmekaar: elke maand 'n gasspreker, 'n pilaar en nuwe kontakte."
+- **Unsplash-foto's** (`content/photos.ts`, direk van images.unsplash.com gelaai soos Unsplash vereis, met erkenning aan die fotograaf):
+  - Oor ons: Pretoria-panorama met die Uniegebou (Sipho Ndebele).
+  - Vrae: twee vroue in gesprek, by die nuwe "Jou vraag nie hier nie? Vra 'n mens."-afdeling (Christina @ wocintechchat.com). Hersien dié teks.
+- Ledekolligte moet steeds regte foto's van die lid gebruik, nie voorraadfoto's nie.

@@ -4,7 +4,11 @@ import JoinSteps from '../sections/JoinSteps.astro';
 import { Faq } from '../islands/Faq';
 import { faqCategories } from '@content/faq';
 import { contact } from '@content/site';
-import type { Locale } from '../../i18n';
+import { photos } from '@content/photos';
+import PhotoCredit from '../site/PhotoCredit.astro';
+import { Button } from '../ds/core/Button';
+import { localizePath, type Locale } from '../../i18n';
+const talk = photos.gesprek;
 interface Props { lang: Locale }
 const { lang } = Astro.props;
 
@@ -36,6 +40,20 @@ const jsonLd = {
       </div>
     ))}
     <p class="faqmore">Nog 'n vraag? Bel ons by <a href={'tel:' + contact.phone.replace(/\s/g, '')}>{contact.phone}</a> of e-pos <a href={'mailto:' + contact.email}>{contact.email}</a>.</p>
+  </div>
+</section>
+<section class="bg-paper py-96">
+  <div class="wrap photosplit">
+    <figure class="photosplit__fig">
+      <img class="photosplit__img photosplit__img--land" src={talk.src} alt={talk.alt} width={talk.width} height={talk.height} loading="lazy" decoding="async" />
+      <PhotoCredit photo={talk} />
+    </figure>
+    <div class="photosplit__text">
+      <div class="eyebrow">Vra die Kamer</div>
+      <h2 class="h-m">Jou vraag nie hier nie?<br /><i class="em-gold">Vra 'n mens.</i></h2>
+      <p>Bring jou sakeprobleem of -navraag. Binne 48 uur sal die Sakekamer met jou kontak maak.</p>
+      <Button variant="secondary" href={localizePath('/', lang) + '#vra-die-kamer'}>Vra die Kamer</Button>
+    </div>
   </div>
 </section>
 <JoinSteps lang={lang} />

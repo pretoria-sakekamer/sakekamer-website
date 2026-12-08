@@ -1,0 +1,7 @@
+---
+/** "Foto: Name op Unsplash" credit line, linked as Unsplash requires. */
+import { unsplashUrl, type Photo } from '@content/photos';
+interface Props { photo: Photo; class?: string }
+const { photo, class: cls } = Astro.props;
+---
+<figcaption class:list={['photocredit', cls]}><slot />Foto: <a href={photo.byUrl} rel="noopener">{photo.by}</a> op <a href={unsplashUrl} rel="noopener">Unsplash</a></figcaption>

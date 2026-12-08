@@ -3,8 +3,15 @@ import PageHead from '../sections/PageHead.astro';
 import { Kicker } from '../site/Kicker';
 import { Placeholder } from '../site/Placeholder';
 import { aboutLayers, founders, team } from '@content/community';
+import { photos } from '@content/photos';
+import PhotoCredit from '../site/PhotoCredit.astro';
+const pta = photos.pretoria;
 ---
 <PageHead kicker="Oor ons">Ons glo in Pretoria.<br /><i class="em-gold">Ons glo in haar mense.</i></PageHead>
+<figure class="widephoto">
+  <img src={pta.src} alt={pta.alt} width={pta.width} height={pta.height} loading="lazy" decoding="async" />
+  <div class="wrap"><PhotoCredit photo={pta}>Pretoria, die stad waarin ons glo. </PhotoCredit></div>
+</figure>
 <section class="bg-white" style="padding:72px 0">
   <div class="wrap wrap--1080">
     <dl style="margin:0">
