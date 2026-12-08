@@ -35,7 +35,7 @@ export const tierFeatures: TierFeature[] = [
 
 export const joinSteps: JoinStep[] = [
   { n: 'i.', title: 'Kom kuier as gas', text: "Bywoon 'n Koffie-en-Kenmekaar en ontmoet die lede." },
-  { n: 'ii.', title: 'Kies jou vlak', text: 'Van R100 tot R6 000 per maand. Betaal maandeliks of jaarliks.' },
+  { n: 'ii.', title: 'Kontak ons', text: "Bel of e-pos ons, en ons help jou om lid te word." },
   { n: 'iii.', title: 'Ons stel jou voor', text: "Binne jou eerste maand stel 'n direkteur jou aan drie lede voor. " },
 ];
 

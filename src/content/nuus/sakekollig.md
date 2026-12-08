@@ -16,7 +16,7 @@ Te veel van Pretoria se sakestories word nooit vertel nie. Deur SakeKollig help 
 
 ## Wie kry 'n ledekollig?
 
-Lede op die Groei-vlak en hoër kry 'n jaarlikse ledekollig as deel van hul lidmaatskap.
+Wil jy jou storie deel? Kontak ons gerus.
 
 ## Het jy 'n storie?
 

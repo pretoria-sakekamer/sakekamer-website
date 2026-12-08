@@ -17,7 +17,7 @@ export const nextEvent = {
 export const months = ['Jan', 'Feb', 'Mrt', 'Apr', 'Mei', 'Jun', 'Jul', 'Aug', 'Sep', 'Okt', 'Nov', 'Des'];
 
 export const eventFormats: EventFormat[] = [
-  { title: 'Koffie-en-Kenmekaar', when: 'Elke maand · 08:00', text: 'Ontbyt, gasspreker en Wie soek wat.' },
+  { title: 'Koffie-en-Kenmekaar', when: 'Elke maand · 08:00', text: 'Ontbyt, gasspreker en nuwe kontakte.' },
   { title: 'SakeSkool', when: 'Werkswinkels', text: 'Praktiese sessies deur lede en vennote.' },
   { title: 'SakeWêreld', when: 'Ambassade-aande', text: 'Saam met ambassades en bilaterale kamers.' },
 ];

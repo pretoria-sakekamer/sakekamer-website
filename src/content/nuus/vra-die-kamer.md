@@ -2,6 +2,7 @@
 title: "Vra die Kamer: 'n mens, nie 'n stelsel nie"
 date: 2026-12-03
 kind: artikel
+draft: true
 pillar: SakeNetwerk
 excerpt: "Sit jy met 'n sakeprobleem of -navraag? Vra die Kamer. Binne 48 uur sal die Sakekamer met jou kontak maak."
 featured: true

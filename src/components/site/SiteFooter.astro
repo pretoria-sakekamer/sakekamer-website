@@ -1,7 +1,6 @@
 ---
 /** Global footer (SiteFooter in Pages.jsx): giant rally cry, logo, links, contact, newsletter. */
 import { Logo } from '../ds/brand/Logo';
-import { Newsletter } from '../islands/Newsletter';
 import { contact, nav, site } from '@content/site';
 import { localizePath, type Locale } from '../../i18n';
 
@@ -21,7 +20,10 @@ const { lang } = Astro.props;
         <a href={'mailto:' + contact.email}>{contact.email}</a>
         <span>{contact.area}</span>
       </address>
-      <Newsletter client:idle />
+      <div class="news">
+        <span class="news__lab">DIE NUUSBRIEF</span>
+        <a class="news__row news__mail" href={'mailto:' + contact.email + '?subject=' + encodeURIComponent('Teken my in vir die nuusbrief')}><span>E-pos ons om in te teken</span><span class="news__btn">INTEKEN</span></a>
+      </div>
     </div>
     <div class="foot__base"><span>{site.copyright}</span><span>{site.legal}</span></div>
   </div>

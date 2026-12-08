@@ -25,7 +25,7 @@ export function PillarAccordion() {
             <div id={id} className={'acc__panel' + (on ? ' is-open' : '')} inert={!on}>
               <div className="acc__clip">
                 <div className="acc__body">
-                  <span className="acc__meta">Net vir lede:<br /><span>{p.only}</span><br /><br />Binnekort:<br /><span>{p.soon}</span></span>
+                  <span className="acc__meta">Net vir lede:<br /><span>{p.only}</span><br /><br />Beplan vir 2027:<br /><span>{p.soon}</span></span>
                   <p className="acc__text">{p.body}</p>
                 </div>
               </div>

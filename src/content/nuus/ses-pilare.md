@@ -2,6 +2,7 @@
 title: "Ses pilare, een netwerk: wat lidmaatskap vir jou besigheid doen"
 date: 2026-12-05
 kind: artikel
+draft: true
 excerpt: "Die waarde van die Sakekamer kom van lede vir mekaar. So werk die ses pilare waarop alles gebou is."
 featured: false
 image: /images/nuus/ses-pilare.webp

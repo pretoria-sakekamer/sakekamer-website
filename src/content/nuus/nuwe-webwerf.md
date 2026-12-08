@@ -2,6 +2,7 @@
 title: "Welkom by die Pretoria Sakekamer se nuwe webwerf"
 date: 2026-12-08
 kind: artikel
+draft: true
 excerpt: "Alles wat die Sakekamer vir jou besigheid doen, nou op een plek: van Vra die Kamer tot die Ledegids, die funksies en ons nuus."
 image: /images/pretoria-klapperkop-sunset.jpg
 imageAlt: "Pretoria met sonsondergang, gesien van Klapperkop"

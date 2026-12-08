@@ -1,8 +1,8 @@
 ---
 /** "Jy hoef dit nie alleen te doen nie." — join in 3 steps, on navy-950. */
 import { Button } from '../ds/core/Button';
-import { Placeholder } from '../site/Placeholder';
 import { joinSteps } from '@content/membership';
+import { contact } from '@content/site';
 import { localizePath, type Locale } from '../../i18n';
 interface Props { lang: Locale }
 const { lang } = Astro.props;
@@ -16,9 +16,8 @@ const { lang } = Astro.props;
       ))}
     </ol>
     <div class="btn-row join__cta">
-      <Button size="lg" iconRight="arrow-right" href={localizePath('/lidmaatskap', lang) + '#vlakke'}>Word 'n lid</Button>
+      <Button size="lg" iconRight="arrow-right" href={'mailto:' + contact.email + '?subject=' + encodeURIComponent("Ek wil lid word")}>Word 'n lid</Button>
       <Button size="lg" variant="secondary" onDark href={localizePath('/funksies', lang)}>Kom eers kuier</Button>
     </div>
-    <p class="join__note">Stap iii is 'n voorstel. <Placeholder dark>bevestig aanbod</Placeholder></p>
   </div>
 </section>
