@@ -6,7 +6,7 @@ import { Checkbox } from '../ds/forms/Checkbox';
 import { email as validateEmail, HONEYPOT, isPhone, required } from '../../lib/forms';
 import { emailHref, whatsappHref } from '../../lib/geloftedag';
 
-type Errors = Partial<Record<'name' | 'phone' | 'email' | 'consent', string>>;
+type Errors = Partial<Record<'name' | 'business' | 'phone' | 'email' | 'consent', string>>;
 
 /**
  * Geloftedag interest form: name, business, cellphone, email and POPIA consent.
@@ -26,6 +26,7 @@ export function GeloftedagForm() {
     e.preventDefault();
     const next: Errors = {
       name: required(f.name, 'Vul asseblief jou naam en van in.'),
+      business: required(f.business, 'Vul asseblief jou besigheid se naam in.'),
       phone: !f.phone.trim() ? 'Vul asseblief jou selfoonnommer in.' : isPhone(f.phone) ? undefined : "Voer asseblief 'n geldige selfoonnommer in, bv. 082 123 4567.",
       email: validateEmail(f.email),
       consent: consent ? undefined : 'Merk asseblief die blokkie sodat ons jou mag kontak.',
@@ -61,7 +62,7 @@ export function GeloftedagForm() {
       <h3 className="gd-form__h" id="gd-form-h">Ek stel belang om lid te word</h3>
       <div className="form-stack">
         <Input label="Naam en van" required autoComplete="name" value={f.name} onChange={set('name')} error={errors.name} />
-        <Input label="Besigheid" autoComplete="organization" value={f.business} onChange={set('business')} />
+        <Input label="Besigheid" required autoComplete="organization" value={f.business} onChange={set('business')} error={errors.business} />
         <div className="gd-form__two">
           <Input label="Selfoon" required type="tel" inputMode="tel" autoComplete="tel" placeholder="082 123 4567" value={f.phone} onChange={set('phone')} error={errors.phone} />
           <Input label="E-pos" required type="email" autoComplete="email" placeholder="naam@besigheid.co.za" value={f.email} onChange={set('email')} error={errors.email} />

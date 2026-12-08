@@ -82,7 +82,7 @@ export async function POST(request: Request): Promise<Response> {
     phone: clean(body.phone, 40),
     email: clean(body.email, 160).toLowerCase(),
   };
-  if (!e.name || !PHONE.test(e.phone) || !EMAIL.test(e.email) || body.consent !== true) return json(422, { ok: false, error: 'invalid' });
+  if (!e.name || !e.business || !PHONE.test(e.phone) || !EMAIL.test(e.email) || body.consent !== true) return json(422, { ok: false, error: 'invalid' });
 
   const env = process.env;
   const key = env.RESEND_API_KEY;
@@ -95,7 +95,7 @@ export async function POST(request: Request): Promise<Response> {
 
   const [sheet, notify] = await Promise.allSettled([
     sheetUrl ? appendToSheet(sheetUrl, env.SHEETS_WEBHOOK_SECRET || '', e, when) : Promise.resolve(false),
-    key ? sendEmail(key, { from, to, reply_to: e.email, subject: `Geloftedag: ${e.name}${e.business ? ` (${e.business})` : ''}`, html: notificationHtml(e, when) }) : Promise.resolve(false),
+    key ? sendEmail(key, { from, to, reply_to: e.email, subject: `Geloftedag: ${e.name} (${e.business})`, html: notificationHtml(e, when) }) : Promise.resolve(false),
   ]);
   const stored = (sheet.status === 'fulfilled' && sheet.value) || (notify.status === 'fulfilled' && notify.value);
   if (!stored) return json(502, { ok: false, error: 'delivery-failed' });
