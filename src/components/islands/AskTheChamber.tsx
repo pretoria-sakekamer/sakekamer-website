@@ -66,7 +66,7 @@ export function AskTheChamber() {
           </form>
           <div className="ask__promise">
             <div className="ask__48">48<span>UUR</span></div>
-            <p>Bring jou sakeprobleem. Binne 48 uur verbind ons jou met 'n lid wat kan help. 'n Mens, nie 'n stelsel nie.</p>
+            <p>Bring jou sakeprobleem of -navraag. Binne 48 uur sal die Sakekamer met jou kontak maak. 'n Mens, nie 'n stelsel nie.</p>
           </div>
         </div>
       </div>
