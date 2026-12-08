@@ -62,7 +62,7 @@ There were 31 placeholders, matching the prototype one for one. Some repeat on t
 |---|---|---|---|
 | D1 | (no label) | The Ledegids now lists 93 member businesses from the 2026 member list. Still to do: confirm the sector of the 29 businesses under "Ander" and of the guessed ones, add each member's area and website, and confirm that members agree to be listed. The review spreadsheet `Ledegids_hersiening.xlsx` has a column for each. | `content/directory.ts` |
 | D2 | ~~`naam`~~ | Done: real business names replace "Besigheid 1–8". | `content/directory.ts` |
-| D3 | (no label) | Confirm the 74 website addresses. They were derived from members' e-mail domains and could not be checked. | `content/directory.ts` → `website` |
+| D3 | (no label) | Websites and logos. 64 website addresses (derived from e-mail domains and opened on 8 December 2026) and 60 logos (taken from those websites, in `public/logos/lede/`). Members without a logo show their initials. Confirm both with the members, and ask the others for a logo. | `content/directory.ts` → `website`, `logo` |
 | D4 | `omslagfoto` | Member profiles. Every member in the Ledegids links to `/ledegids/<name>`, but only the demonstration profile exists so far (`/ledegids/voorbeeld-rekenmeesters`). The other links lead to the 404 page until each member's profile is added. | `content/profiles.ts` |
 
 ## Nuus (`/nuus`)

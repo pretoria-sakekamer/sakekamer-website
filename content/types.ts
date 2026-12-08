@@ -75,6 +75,10 @@ export interface DirectoryEntry {
   area?: string;
   /** The business's own website, e.g. "https://www.example.co.za/". */
   website?: string;
+  /** Logo in public/logos/lede/. Members without one show their initials. */
+  logo?: string;
+  /** The logo is white or light, so it sits on a navy tile. */
+  logoOnDark?: boolean;
   /** The demonstration entry: listed first with a "Voorbeeld" label and left out of the counts. */
   example?: boolean;
 }

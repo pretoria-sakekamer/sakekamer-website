@@ -391,9 +391,13 @@
 .dir__top{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;align-items:end}
 .dir__tags{margin:20px 0 32px}
 .dir__list{border-top:var(--rule)}
-.dir__row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1.2fr) auto;grid-template-areas:"name meta web btn";gap:20px;align-items:center;padding:20px 0;border-bottom:1px solid var(--stone)}
+.dir__row{display:grid;grid-template-columns:96px minmax(0,2fr) minmax(0,1fr) minmax(0,1.2fr) auto;grid-template-areas:"logo name meta web btn";gap:20px;align-items:center;padding:20px 0;border-bottom:1px solid var(--stone)}
 .dir__name{grid-area:name;font:500 24px/1.2 var(--font-display);color:var(--navy-900);text-decoration:none}
 .dir__name:hover{color:var(--gold-700)}
+.dir__logo{grid-area:logo;width:96px;height:60px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid var(--stone);padding:8px;text-decoration:none;overflow:hidden}
+.dir__logo img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.dir__logo--dark{background:var(--navy-900);border-color:var(--navy-900)}
+.dir__logo span{font:500 22px/1 var(--font-display);color:var(--text-muted);letter-spacing:.02em}
 .dir__row--example{background:var(--paper);padding-inline:16px;margin-inline:-16px}
 .dir__ex{display:inline-block;margin-left:12px;vertical-align:4px;font:800 10px/1 var(--font-sans);letter-spacing:.16em;text-transform:uppercase;color:var(--navy-900);background:var(--gold-500);padding:5px 8px}
 .dir__meta{grid-area:meta;display:flex;flex-direction:column;gap:4px}
@@ -572,7 +576,10 @@
   .month__day{font-size:32px}
 
   .dir__top{grid-template-columns:1fr;gap:12px}
-  .dir__row{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"name btn" "meta btn" "web btn";gap:6px 16px}
+  .dir__row{grid-template-columns:64px minmax(0,1fr) auto;grid-template-areas:"logo name btn" "logo meta btn" "logo web btn";gap:4px 14px;align-items:start}
+  .dir__logo{width:64px;height:44px;padding:5px}
+  .dir__logo span{font-size:17px}
+  .dir__btn{align-self:center}
   .dir__name{font-size:21px}
   .dir__ex{display:table;margin:8px 0 2px}
   .dir__meta{flex-direction:row;gap:6px;flex-wrap:wrap}

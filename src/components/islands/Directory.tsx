@@ -11,8 +11,12 @@ import { displayDomain, slugify } from '../../lib/slug';
 /** The demonstration profile is listed first, so visitors can see what a profile looks like. */
 const examples: DirectoryEntry[] = profiles
   .filter(p => p.example)
-  .map(p => ({ name: p.name, sector: p.sector, area: p.area, website: p.website, example: true }));
+  .map(p => ({ name: p.name, sector: p.sector, area: p.area, website: p.website, logo: p.logo, example: true }));
 const directory = [...examples, ...members];
+
+/** Up to two initials for members without a logo. */
+const initials = (name: string) =>
+  name.split(/[\s-]+/).filter(w => /^[A-Za-zÀ-ÿ0-9]/.test(w) && !/^(en|&|t\/a|van|die|de)$/i.test(w)).slice(0, 2).map(w => w[0]).join('').toUpperCase();
 
 /** Extra search words per sector, so "prokureur" finds Regte and "boekhouer" finds Finansies. */
 const sectorWords: Record<string, string> = {
@@ -71,6 +75,9 @@ export function Directory({ askHref, profileBase }: { askHref: string; profileBa
             const profile = `${profileBase}/${slugify(r.name)}`;
             return (
               <div key={r.name} className={r.example ? 'dir__row dir__row--example' : 'dir__row'}>
+                <a className={r.logoOnDark ? 'dir__logo dir__logo--dark' : 'dir__logo'} href={profile} tabIndex={-1} aria-hidden="true">
+                  {r.logo ? <img src={r.logo} alt="" loading="lazy" decoding="async" /> : <span>{initials(r.name)}</span>}
+                </a>
                 <a className="dir__name" href={profile}>{r.name}{r.example && <span className="dir__ex">Voorbeeld-profiel</span>}</a>
                 <span className="dir__meta">
                   <span className="dir__sector">{r.sector}</span>
