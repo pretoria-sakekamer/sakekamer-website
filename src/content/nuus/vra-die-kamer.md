@@ -5,6 +5,8 @@ kind: artikel
 pillar: SakeNetwerk
 excerpt: "Sit jy met 'n sakeprobleem of -navraag? Vra die Kamer. Binne 48 uur sal die Sakekamer met jou kontak maak."
 featured: true
+image: /images/nuus/vra-die-kamer.webp
+imageAlt: "Vra die Kamer: binne 48 uur, 'n mens, nie 'n stelsel nie"
 ---
 
 Elke besigheid loop vas. Jy soek 'n betroubare verskaffer, jy wonder hoe om 'n probleem met die munisipaliteit op te los, of jy het net iemand nodig wat dit al gedoen het. Daarvoor is Vra die Kamer.

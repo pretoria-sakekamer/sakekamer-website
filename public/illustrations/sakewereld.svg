@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title>SakeWêreld: die wêreld na Pretoria</title>
+<circle cx="200" cy="150" r="105" fill="#F4E8D6" stroke="#0E1030" stroke-width="2"/>
+<g stroke="#0E1030" stroke-width="1.5" opacity=".45">
+<ellipse cx="200" cy="150" rx="45" ry="105"/><ellipse cx="200" cy="150" rx="85" ry="105"/>
+<path d="M95 150 H305 M110 100 H290 M110 200 H290"/>
+</g>
+<path d="M60 70 C120 20 230 40 228 196" stroke="#CA8E31" stroke-width="3" stroke-dasharray="1 9"/>
+<path d="M340 60 C320 120 280 170 236 200" stroke="#CA8E31" stroke-width="3" stroke-dasharray="1 9"/>
+<path d="M232 228 c-14 -16 -22 -28 -22 -40 a22 22 0 0 1 44 0 c0 12 -8 24 -22 40 z" fill="#CA8E31" stroke="#0E1030" stroke-width="2"/>
+<circle cx="232" cy="188" r="7" fill="#0E1030"/>
+<circle cx="60" cy="70" r="8" fill="#fff" stroke="#0E1030" stroke-width="2"/><circle cx="340" cy="60" r="8" fill="#fff" stroke="#0E1030" stroke-width="2"/>
+</svg>

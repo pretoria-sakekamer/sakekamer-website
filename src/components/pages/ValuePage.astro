@@ -17,6 +17,7 @@ const { lang } = Astro.props;
       <div>
         <div class="band__name">{p.name}</div>
         <h2 class="band__h" id={'band-' + p.n}>{p.line}</h2>
+        <img class="band__art" src={`/illustrations/${p.name.toLowerCase().replace('ê', 'e')}.svg`} alt="" width="400" height="300" loading="lazy" decoding="async" />
       </div>
       <div class="band__body">
         <p>{p.body}</p>

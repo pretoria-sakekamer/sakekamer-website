@@ -4,6 +4,8 @@ date: 2026-11-28
 kind: artikel
 pillar: SakeKollig
 excerpt: "Elke besigheid het 'n storie. Deur ledekolligte op ons medianetwerke help ons lede om gesien te word."
+image: /images/nuus/sakekollig.webp
+imageAlt: "Illustrasie van 'n lid in die kollig, met Pretoria se silhoeët"
 ---
 
 Te veel van Pretoria se sakestories word nooit vertel nie. Deur SakeKollig help ons lede om hul stories te vertel deur ons medianetwerke: ledekolligte, sosiale media en die nuusbrief.

@@ -4,6 +4,8 @@ date: 2026-12-05
 kind: artikel
 excerpt: "Die waarde van die Sakekamer kom van lede vir mekaar. So werk die ses pilare waarop alles gebou is."
 featured: true
+image: /images/nuus/ses-pilare.webp
+imageAlt: "Illustrasies van die ses pilare: SakeNetwerk, SakeSkool, SakeGroei, SakeStem, SakeWêreld en SakeKollig"
 ---
 
 Ons het nie 'n groot personeel nodig om waarde te lewer nie. Die slimste waarde kom van lede vir mekaar, met die Sakekamer as die verbinder. Dit word sterker met elke nuwe lid. Alles wat ons doen, rus op ses pilare.

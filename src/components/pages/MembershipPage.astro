@@ -9,6 +9,17 @@ const { lang } = Astro.props;
 ---
 <MembershipTiers client:load />
 <Calculator client:idle joinHref={localizePath('/lidmaatskap', lang) + '#vlakke'} />
+<section class="bg-white py-96">
+  <div class="wrap photosplit">
+    <img class="photosplit__img" src="/images/event-1.jpg" alt="Sakelui gesels by 'n netwerkfunksie" width="700" height="1050" loading="lazy" decoding="async" />
+    <div class="photosplit__text">
+      <div class="eyebrow">Waarom lid word</div>
+      <h2 class="h-m">'n Handdruk kan<br /><i class="em-gold">'n kliënt word.</i></h2>
+      <p>Die slimste waarde kom van lede vir mekaar. Elke maand ontmoet jy ander sakelui by Koffie-en-Kenmekaar, en die Sakekamer stel jou voor aan die besighede wat jy moet ken.</p>
+      <Button variant="secondary" href={localizePath('/funksies', lang)}>Sien die funksies</Button>
+    </div>
+  </div>
+</section>
 <section class="bg-paper py-96">
   <div class="wrap faqlink">
     <h2 class="h-m">Vrae wat lede vra</h2>

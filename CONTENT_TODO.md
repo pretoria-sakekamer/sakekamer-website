@@ -115,3 +115,10 @@ There were 31 placeholders, matching the prototype one for one. Some repeat on t
 
 - [ ] English slugs, if wanted (for example `/en/membership`). Today `/en/` mirrors the Afrikaans slugs.
 - [ ] Event photo credit (`public/images/event-2.jpg`)
+
+## Visuele elemente (Desember 2026)
+
+- **Illustrasies** (`public/illustrations/`, eie werk in navy en goud): ses pilaarprente op Wat jy kry, en 'n Pretoria-silhoeët (Voortrekkermonument, Uniegebou, Lukasrand-toring, jakarandas) onderaan elke binneblad se kop.
+- **Artikelbuitebladsye** (`public/images/nuus/`): ses-pilare, vra-die-kamer, sakekollig.
+- **Foto's:** `event-1.jpg` op Lidmaatskap ("Waarom lid word") en `event-2.jpg` op Funksies. Albei is voorraadfoto's; vervang hulle met regte foto's van Sakekamer-funksies sodra daar is.
+- **Nuwe teks om te hersien:** Lidmaatskap "'n Handdruk kan 'n kliënt word." en die Funksies-onderskrif "Koffie-en-Kenmekaar: elke maand 'n gasspreker, 'n pilaar en nuwe kontakte."

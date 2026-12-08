@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title>SakeKollig: jou storie, ons platforms</title>
+<path d="M118 70 L150 58 L290 250 L110 250 Z" fill="#EAD2AD" opacity=".7"/>
+<rect x="88" y="40" width="58" height="40" rx="6" transform="rotate(-22 117 60)" fill="#0E1030"/>
+<path d="M140 40 l10 -12 M120 30 l2 -16 M158 62 l16 -6" stroke="#CA8E31" stroke-width="3"/>
+<ellipse cx="200" cy="250" rx="96" ry="14" fill="#CA8E31" opacity=".55"/>
+<circle cx="200" cy="150" r="22" fill="#fff" stroke="#0E1030" stroke-width="2"/>
+<path d="M162 248 v-36 a38 38 0 0 1 76 0 v36" fill="#fff" stroke="#0E1030" stroke-width="2"/>
+<path d="M300 110 h56 v40 h-30 l-14 12 v-12 h-12 z" fill="#fff" stroke="#0E1030" stroke-width="2"/>
+<path d="M312 124 h32 M312 136 h20" stroke="#CA8E31" stroke-width="2.5"/>
+<path d="M300 200 l6 14 15 1 -12 10 4 15 -13 -8 -13 8 4 -15 -12 -10 15 -1 z" fill="#CA8E31" stroke="#0E1030" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title>SakeGroei: mentorskap, een-tot-een</title>
+<path d="M40 260 H360" stroke="#0E1030" stroke-width="2"/>
+<rect x="70" y="205" width="44" height="55" fill="#F4E8D6" stroke="#0E1030" stroke-width="2"/>
+<rect x="134" y="170" width="44" height="90" fill="#F4E8D6" stroke="#0E1030" stroke-width="2"/>
+<rect x="198" y="130" width="44" height="130" fill="#EAD2AD" stroke="#0E1030" stroke-width="2"/>
+<rect x="262" y="85" width="44" height="175" fill="#CA8E31" stroke="#0E1030" stroke-width="2"/>
+<path d="M284 85 C284 60 296 44 318 38 C320 60 308 74 284 78" fill="#CA8E31" stroke="#0E1030" stroke-width="2"/>
+<path d="M284 80 C278 60 262 52 244 54 C246 72 262 80 284 82" fill="#fff" stroke="#0E1030" stroke-width="2"/>
+<path d="M60 150 C120 140 200 100 250 50" stroke="#0E1030" stroke-width="2" stroke-dasharray="2 8"/>
+<circle cx="92" cy="182" r="9" fill="#0E1030"/><circle cx="156" cy="146" r="9" fill="#0E1030"/>
+<path d="M101 182 Q128 170 147 150" stroke="#CA8E31" stroke-width="2.5"/>
+</svg>
