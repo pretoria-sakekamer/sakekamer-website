@@ -19,7 +19,7 @@ export const team: TeamMember[] = [
   { name: 'Brigit Becker', role: 'Administratiewe assistent' },
 ];
 
-export const founders = 'Met dank aan ons stigters, Fergus en Marina Ferguson, wat die Pretoria Sakekamer in 2023 van nuuts af gebou het.';
+export const founders = 'Met dank aan Fergus Ferguson, wat as een van die stigterslede, die Pretoria Sakekamer in 2023 van nuuts af gebou het.';
 
 /** Quarterly report-back figures. Three are PLEKHOUER until the first quarter's numbers are in. */
 export const stats: Stat[] = [
