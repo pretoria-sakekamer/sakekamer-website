@@ -1,0 +1,115 @@
+---
+/**
+ * Ledegids member profile. Every block is optional except the name and sector,
+ * so a profile can start small and grow as the member supplies information.
+ */
+import { Kicker } from '../site/Kicker';
+import { Placeholder } from '../site/Placeholder';
+import { Button } from '../ds/core/Button';
+import { Badge } from '../ds/core/Badge';
+import { directory } from '@content/directory';
+import type { MemberProfile } from '@content/types';
+import { displayDomain, slugify } from '../../lib/slug';
+import { localizePath, type Locale } from '../../i18n';
+interface Props { lang: Locale; profile: MemberProfile }
+const { lang, profile: p } = Astro.props;
+const base = localizePath('/ledegids', lang);
+const askHref = localizePath('/', lang) + '#vra-die-kamer';
+const initials = p.name.split(/\s+/).filter(w => /^[A-Za-zÀ-ÿ]/.test(w)).slice(0, 2).map(w => w[0]).join('').toUpperCase();
+const related = directory.filter(d => d.sector === p.sector && d.name !== p.name).slice(0, 4);
+const tel = p.contact?.phone ? 'tel:' + p.contact.phone.replace(/\s/g, '') : undefined;
+---
+{p.example && (
+  <div class="prof__example" role="note">
+    <div class="wrap"><strong>Voorbeeld-profiel.</strong> Hierdie besigheid bestaan nie. Die bladsy wys watter inligting 'n lid se profiel in die Ledegids kan bevat.</div>
+  </div>
+)}
+<section class="bg-paper prof__head">
+  <div class="wrap">
+    <p class="prof__crumb"><a href={base}>Ledegids</a> <span aria-hidden="true">/</span> {p.sector}</p>
+    <div class="prof__cover">
+      {p.cover ? <img src={p.cover} alt="" /> : <Placeholder>omslagfoto</Placeholder>}
+    </div>
+    <div class="prof__id">
+      <div class="prof__logo">
+        {p.logo ? <img src={p.logo} alt={'Logo: ' + p.name} /> : <span aria-hidden="true">{initials}</span>}
+      </div>
+      <div class="prof__title">
+        <Kicker>{p.sector}{p.area ? ` · ${p.area}` : ''}</Kicker>
+        <h1 class="prof__h">{p.name}</h1>
+        {p.tagline && <p class="prof__tag">{p.tagline}</p>}
+        <div class="prof__badges">
+          {p.memberSince && <Badge tone="navy">Lid sedert {p.memberSince}</Badge>}
+          {p.tier && <Badge>{p.tier}-lid</Badge>}
+        </div>
+      </div>
+      <div class="prof__cta">
+        {p.website && <Button href={p.website} target="_blank" rel="noopener" iconRight="arrow-right">Besoek webwerf</Button>}
+        {p.contact?.email && <Button variant="secondary" href={'mailto:' + p.contact.email}>Kontak</Button>}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-white py-96">
+  <div class="wrap prof__grid">
+    <div class="prof__main">
+      {p.about && (
+        <div class="prof__block">
+          <h2 class="prof__bh">Oor ons</h2>
+          {p.about.map(t => <p class="prof__p">{t}</p>)}
+        </div>
+      )}
+      {p.services && (
+        <div class="prof__block">
+          <h2 class="prof__bh">Dienste</h2>
+          <ul class="prof__services">{p.services.map(s => <li>{s}</li>)}</ul>
+        </div>
+      )}
+      {p.memberOffer && (
+        <div class="prof__block prof__offer">
+          <div class="eyebrow">Aanbod vir lede</div>
+          <p>{p.memberOffer}</p>
+        </div>
+      )}
+      {p.wanted && (
+        <div class="prof__block">
+          <h2 class="prof__bh">Wie soek wat</h2>
+          <ul class="prof__wanted">
+            {p.wanted.map(w => <li><span class:list={['prof__kind', w.kind === 'SOEK' ? 'is-soek' : 'is-bied']}>{w.kind}</span> {w.text}</li>)}
+          </ul>
+        </div>
+      )}
+    </div>
+
+    <aside class="prof__side" aria-label="Kontakbesonderhede">
+      <div class="prof__card">
+        <h2 class="prof__ch">Kontak</h2>
+        <dl class="prof__dl">
+          {p.contact?.person && (<><dt>Kontakpersoon</dt><dd>{p.contact.person}{p.contact.role && <span class="prof__role">{p.contact.role}</span>}</dd></>)}
+          {p.contact?.phone && (<><dt>Telefoon</dt><dd><a href={tel}>{p.contact.phone}</a></dd></>)}
+          {p.contact?.email && (<><dt>E-pos</dt><dd><a href={'mailto:' + p.contact.email}>{p.contact.email}</a></dd></>)}
+          {p.website && (<><dt>Webwerf</dt><dd><a href={p.website} target="_blank" rel="noopener">{displayDomain(p.website)}</a></dd></>)}
+          {p.address && (<><dt>Adres</dt><dd>{p.address}</dd></>)}
+          {p.social && (<><dt>Sosiale media</dt><dd class="prof__social">{p.social.map(s => <a href={s.href} target="_blank" rel="noopener">{s.label}</a>)}</dd></>)}
+        </dl>
+      </div>
+      <div class="prof__card prof__card--navy">
+        <p>Soek jy iets anders? Vra die Kamer, en ons stel jou voor aan die regte lid.</p>
+        <Button href={askHref} onDark>Vra die Kamer</Button>
+      </div>
+    </aside>
+  </div>
+</section>
+
+{related.length > 0 && (
+  <section class="bg-paper py-96">
+    <div class="wrap">
+      <h2 class="h-m prof__relh">Ander lede in {p.sector}</h2>
+      <ul class="prof__related">
+        {related.map(r => <li><a href={`${base}/${slugify(r.name)}`}>{r.name}</a></li>)}
+      </ul>
+      <Button variant="secondary" href={base}>Terug na die Ledegids</Button>
+    </div>
+  </section>
+)}

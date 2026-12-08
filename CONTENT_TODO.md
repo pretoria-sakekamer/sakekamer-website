@@ -62,6 +62,8 @@ There were 31 placeholders, matching the prototype one for one. Some repeat on t
 |---|---|---|---|
 | D1 | (no label) | The Ledegids now lists 93 member businesses from the 2026 member list. Still to do: confirm the sector of the 29 businesses under "Ander" and of the guessed ones, add each member's area and website, and confirm that members agree to be listed. The review spreadsheet `Ledegids_hersiening.xlsx` has a column for each. | `content/directory.ts` |
 | D2 | ~~`naam`~~ | Done: real business names replace "Besigheid 1–8". | `content/directory.ts` |
+| D3 | (no label) | Confirm the 74 website addresses. They were derived from members' e-mail domains and could not be checked. | `content/directory.ts` → `website` |
+| D4 | `omslagfoto` | Member profiles. Every member in the Ledegids links to `/ledegids/<name>`, but only the demonstration profile exists so far (`/ledegids/voorbeeld-rekenmeesters`). The other links lead to the 404 page until each member's profile is added. | `content/profiles.ts` |
 
 ## Nuus (`/nuus`)
 
@@ -91,7 +93,7 @@ There were 31 placeholders, matching the prototype one for one. Some repeat on t
 - [ ] **Join** ("Sluit aan" / "Gesels") → membership platform or joining URL
 - [ ] **Member portal** URL for "Lede-portaal · Teken in" (`content/site.ts` → `portalUrl`)
 - [ ] **Renewal** URL
-- [ ] **Member websites** for the Ledegids. A "Webwerf" button appears when `href` is set (`content/directory.ts`)
+- [ ] **Member profiles** for the Ledegids: one entry per member in `content/profiles.ts`. The fields are typed as `MemberProfile` in `content/types.ts`
 - [ ] **Privaatheid / POPIA / PAIA** pages or documents for the footer links
 
 **New copy to review.** The prototype had no wording for these, so the developer wrote it. Please check it, since the rest of the copy is final.

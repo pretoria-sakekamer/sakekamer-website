@@ -12,8 +12,10 @@ interface Props {
   title?: string;
   description?: string;
   image?: string;
+  /** Keep this page out of search engines. */
+  noindex?: boolean;
 }
-const { title, description = site.description, image = '/images/pretoria-klapperkop-sunset.jpg' } = Astro.props;
+const { title, description = site.description, image = '/images/pretoria-klapperkop-sunset.jpg', noindex = false } = Astro.props;
 const lang = getLocale(Astro.url);
 const t = useTranslations(lang);
 const fullTitle = title ? `${title} · ${site.name}` : site.title;
@@ -35,7 +37,7 @@ const isEnScaffold = lang !== defaultLocale;
     {!isEnScaffold && locales.filter(l => l === defaultLocale).map(l => (
       <link rel="alternate" hreflang={l} href={new URL(localizePath(path, l), Astro.site)} />
     ))}
-    {isEnScaffold && <meta name="robots" content="noindex" />}
+    {(isEnScaffold || noindex) && <meta name="robots" content="noindex" />}
     <meta name="theme-color" content="#0E1030" />
     <link rel="icon" type="image/svg+xml" href="/logo/logo-symbol-navy.svg" />
     <link rel="preload" href="/fonts/EBGaramond-500-latin.woff2" as="font" type="font/woff2" crossorigin />

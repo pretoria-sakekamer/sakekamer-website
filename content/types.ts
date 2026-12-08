@@ -73,8 +73,39 @@ export interface DirectoryEntry {
   sector: string;
   /** Area, e.g. "Centurion". Still to be collected from members. */
   area?: string;
-  /** Business website or profile URL. Shows a "Webwerf" button when set. */
-  href?: string;
+  /** The business's own website, e.g. "https://www.example.co.za/". */
+  website?: string;
+}
+
+/**
+ * A member's Ledegids profile page (/ledegids/<slug>). Only `name` and `sector` are required;
+ * every other block is left out of the page when it is empty.
+ */
+export interface MemberProfile {
+  name: string;
+  sector: string;
+  /** Marks the demonstration profile: shows a banner and keeps the page out of search engines. */
+  example?: boolean;
+  tagline?: string;
+  /** Paragraphs for "Oor ons". */
+  about?: string[];
+  services?: string[];
+  /** A member offer for other Sakekamer members. */
+  memberOffer?: string;
+  area?: string;
+  address?: string;
+  memberSince?: string;
+  tier?: string;
+  contact?: { person?: string; role?: string; phone?: string; email?: string };
+  website?: string;
+  social?: { label: string; href: string }[];
+  /** Current "Wie soek wat" posts. */
+  wanted?: { kind: 'SOEK' | 'BIED'; text: string }[];
+  /** Logo and cover photo paths in public/. Placeholders show while they are missing. */
+  logo?: string;
+  cover?: string;
+  /** Slug of a ledekollig in Nuus about this member. */
+  spotlight?: string;
 }
 
 export interface AboutLayer { k: string; v: string }

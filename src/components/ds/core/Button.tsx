@@ -17,6 +17,9 @@ export interface ButtonProps {
   fullWidth?: boolean;
   /** Renders an <a> when set. */
   href?: string;
+  /** Link target and rel, e.g. for external websites. */
+  target?: string;
+  rel?: string;
   type?: 'button' | 'submit' | 'reset';
   /** Associates a submit button with a form elsewhere in the DOM (e.g. a Dialog footer). */
   form?: string;

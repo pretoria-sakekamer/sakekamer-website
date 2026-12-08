@@ -4,6 +4,7 @@ import { contact } from '@content/site';
 import { Button } from '../ds/core/Button';
 import { Tag } from '../ds/core/Tag';
 import { Input } from '../ds/forms/Input';
+import { displayDomain, slugify } from '../../lib/slug';
 
 /** Extra search words per sector, so "prokureur" finds Regte and "boekhouer" finds Finansies. */
 const sectorWords: Record<string, string> = {
@@ -26,7 +27,7 @@ const sectorWords: Record<string, string> = {
  * Ledegids: search Input + sector Tags filter the member list.
  * Search matches name, sector (plus related words) and area. Empty state points visitors to Vra die Kamer.
  */
-export function Directory({ askHref }: { askHref: string }) {
+export function Directory({ askHref, profileBase }: { askHref: string; profileBase: string }) {
   const [q, setQ] = useState('');
   const [sec, setSec] = useState<string>('Alles');
 
@@ -40,7 +41,7 @@ export function Directory({ askHref }: { askHref: string }) {
     const terms = q.toLowerCase().split(/[\s,]+/).filter(Boolean);
     return directory.filter(r => {
       if (sec !== 'Alles' && r.sector !== sec) return false;
-      const hay = `${r.name} ${r.sector} ${sectorWords[r.sector] ?? ''} ${r.area ?? ''}`.toLowerCase();
+      const hay = `${r.name} ${r.sector} ${sectorWords[r.sector] ?? ''} ${r.area ?? ''} ${r.website ?? ''}`.toLowerCase();
       return terms.every(t => hay.includes(t));
     });
   }, [q, sec]);
@@ -58,18 +59,22 @@ export function Directory({ askHref }: { askHref: string }) {
         </div>
         <p className="dir__count" aria-live="polite">{rows.length} {rows.length === 1 ? 'lid' : 'lede'}</p>
         <div className="dir__list">
-          {rows.map(r => (
-            <div key={r.name} className="dir__row">
-              <span className="dir__name">{r.name}</span>
-              <span className="dir__meta">
-                <span className="dir__sector">{r.sector}</span>
-                {r.area && <span className="dir__area">{r.area}</span>}
-              </span>
-              {r.href && (
-                <span className="dir__btn"><Button size="sm" variant="ghost" iconRight="arrow-right" href={r.href} aria-label={`Webwerf: ${r.name}`}>Webwerf</Button></span>
-              )}
-            </div>
-          ))}
+          {rows.map(r => {
+            const profile = `${profileBase}/${slugify(r.name)}`;
+            return (
+              <div key={r.name} className="dir__row">
+                <a className="dir__name" href={profile}>{r.name}</a>
+                <span className="dir__meta">
+                  <span className="dir__sector">{r.sector}</span>
+                  {r.area && <span className="dir__area">{r.area}</span>}
+                </span>
+                <span className="dir__webcell">
+                  {r.website && <a className="dir__web" href={r.website} target="_blank" rel="noopener">{displayDomain(r.website)}</a>}
+                </span>
+                <span className="dir__btn"><Button size="sm" variant="ghost" iconRight="arrow-right" href={profile} aria-label={`Profiel: ${r.name}`}>Profiel</Button></span>
+              </div>
+            );
+          })}
           {!rows.length && <p className="dir__empty">Geen lede gevind nie. Probeer <a href={askHref}>Vra die Kamer</a>.</p>}
         </div>
         <p className="dir__note">Is jou besigheid nie gelys nie, of moet iets reggestel word? E-pos <a href={'mailto:' + contact.email}>{contact.email}</a>.</p>

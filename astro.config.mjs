@@ -9,7 +9,8 @@ export default defineConfig({
     react(),
     // /en/ pages are noindex scaffolding until the English copy exists — keep them out of the sitemap.
     // When EN goes live: remove the filter and add `i18n: { defaultLocale: 'af', locales: { af: 'af-ZA', en: 'en-ZA' } }`.
-    sitemap({ filter: (page) => !/\/en(\/|$)/.test(new URL(page).pathname) }),
+    // The demonstration profile (/ledegids/voorbeeld-rekenmeesters) is noindex too.
+    sitemap({ filter: (page) => !/\/en(\/|$)|^\/ledegids\/voorbeeld-/.test(new URL(page).pathname) }),
   ],
   i18n: {
     defaultLocale: 'af',

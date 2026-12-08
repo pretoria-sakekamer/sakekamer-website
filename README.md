@@ -59,6 +59,13 @@ Each post is a Markdown file in `src/content/nuus/`. The file name becomes the U
 - **Home page.** "Pretoria se stories" shows three posts: those with `featured: true` first, then the newest.
 - **Unpublished files.** A file whose name starts with `_`, or that has `draft: true`, is not published. Copy `_ledekollig-sjabloon.md` to start a ledekollig.
 
+## Ledegids and member profiles
+
+- **The list.** It lives in `content/directory.ts` (name, sector, optional area and website).
+- **Profiles.** Every name and "Profiel" button links to `/ledegids/<slug>`, where the slug is made from the name (see `src/lib/slug.ts`). A profile page exists only for entries in `content/profiles.ts`.
+- **Profile fields.** Only `name` and `sector` are required; the page leaves out every empty block.
+- **The demonstration profile** (`/ledegids/voorbeeld-rekenmeesters`) is a made-up business. It has `example: true`, so it shows a banner, is marked noindex and is left out of the sitemap.
+
 ## Placeholders
 
 Content that is still missing appears as a gold **PLEKHOUER · …** label, rendered by `<Placeholder>`. Every one is listed in [`CONTENT_TODO.md`](./CONTENT_TODO.md). Once that list is clear, hide them all by setting `PUBLIC_SHOW_PLACEHOLDERS=false`.
