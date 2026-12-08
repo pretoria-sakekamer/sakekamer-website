@@ -23,6 +23,10 @@ const nuus = defineCollection({
     imageAlt: z.string().optional(),
     /** Photo credit shown under the photo on the article page, e.g. "Foto: Elize Parker, Rekord". */
     imageCredit: z.string().optional(),
+    /** Optional recording in public/, e.g. /klank/onderhoud.mp3. Shows a "listen" banner on the article page. */
+    audio: z.string().optional(),
+    /** Short description of the recording, shown on the banner. */
+    audioLabel: z.string().optional(),
     author: z.string().default('Pretoria Sakekamer'),
     /** Pin to the home page's "Pretoria se stories". The home page shows three posts: pinned first, then newest. */
     featured: z.boolean().default(false),

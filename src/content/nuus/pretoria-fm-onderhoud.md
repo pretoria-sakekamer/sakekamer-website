@@ -1,10 +1,12 @@
 ---
 title: "Op Pretoria FM: die Sakekamer se nuwe bestuur oor waarde vir lede"
-date: 2026-10-26
+date: 2026-12-06
 kind: artikel
 excerpt: "Voorsitter Janhendrik Oosthuizen en ondervoorsitter Marna Bouwer het by Pretoria FM se 8 tot 10 Kantien gesels oor die Sakekamer se nuwe strategie, die Koffie-en-Kenmekaar en 'n sakegemeenskap wat saamstaan."
 image: /images/nuus/pretoria-fm-onderhoud.webp
 imageAlt: "Janhendrik Oosthuizen en Marna Bouwer, voorsitter en ondervoorsitter van die Pretoria Sakekamer, met die aanhaling: Saam, as 'n sakegemeenskap, kan ons hande vat."
+audio: /klank/pretoria-fm-kantien-sakekamer.mp3
+audioLabel: "Pretoria FM · 8 tot 10 Kantien · 26 Oktober 2026 · 9 min"
 ---
 
 Op Maandag 26 Oktober 2026 was die Sakekamer se nuwe voorsitter, Janhendrik Oosthuizen, en ondervoorsitter, Marna Bouwer, in die ateljee by Pretoria FM. In die oggendprogram *8 tot 10 Kantien* het hulle gesels oor wie die Sakekamer is, die nuwe strategie, en wat dit vir Pretoria se besighede beteken.
