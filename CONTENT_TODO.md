@@ -114,17 +114,16 @@ There were 31 placeholders, matching the prototype one for one. Some repeat on t
 **Other.**
 
 - [ ] English slugs, if wanted (for example `/en/membership`). Today `/en/` mirrors the Afrikaans slugs.
-- [ ] Event photo credit (`public/images/event-2.jpg`)
+- [x] Event photo credit: vervang met die Sakekamer se eie funksiefoto's (`public/images/funksies/`)
 
 ## Visuele elemente (Desember 2026)
 
 - **Illustrasies** (`public/illustrations/`, eie werk in navy en goud): ses pilaarprente op Wat jy kry, en 'n Pretoria-silhoeët (Voortrekkermonument, Uniegebou, Lukasrand-toring, jakarandas) onderaan elke binneblad se kop.
 - **Artikelbuitebladsye** (`public/images/nuus/`): ses-pilare, vra-die-kamer, sakekollig.
-- **Foto's:** `event-1.jpg` op Lidmaatskap ("Waarom lid word") en `event-2.jpg` op Funksies. Albei is voorraadfoto's; vervang hulle met regte foto's van Sakekamer-funksies sodra daar is.
 - **Nuwe teks om te hersien:** Lidmaatskap "'n Handdruk kan 'n kliënt word." en die Funksies-onderskrif "Koffie-en-Kenmekaar: elke maand 'n gasspreker, 'n pilaar en nuwe kontakte."
 - **Unsplash-foto's** (`content/photos.ts`, direk van images.unsplash.com gelaai soos Unsplash vereis, met erkenning aan die fotograaf):
   - Oor ons: Pretoria-panorama met die Uniegebou (Sipho Ndebele), en die Ou Raadsaal op Kerkplein (Kyle-Philip Coulson).
   - Ledegids: jakarandalaan (Niel de Villiers).
-  - Funksies: netwerkfunksie (jimylloyd laumain); vervang `event-2.jpg` daar. Vervang met 'n regte Koffie-en-Kenmekaar-foto sodra daar is.
   - Vrae: twee sakevroue in 'n vergadering, by die nuwe "Jou vraag nie hier nie? Vra 'n mens."-afdeling (Christina @ wocintechchat.com). Hersien dié teks.
 - Ledekolligte moet steeds regte foto's van die lid gebruik, nie voorraadfoto's nie.
+- **Regte funksiefoto's** (`public/images/funksies/`): die spreker-foto op Lidmaatskap en by die volgende Koffie-en-Kenmekaar op die tuisblad; die volle saal op Funksies en by die Koffie-en-Kenmekaar-artikel. Die ou voorraadfoto's `event-1.jpg` en `event-2.jpg` is verwyder.

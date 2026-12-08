@@ -18,7 +18,7 @@ const nuus = defineCollection({
     pillar: z.enum(['SakeNetwerk', 'SakeSkool', 'SakeGroei', 'SakeStem', 'SakeWêreld', 'SakeKollig']).optional(),
     /** One or two sentences for the cards and search engines. */
     excerpt: z.string(),
-    /** Photo in public/, e.g. /images/event-2.jpg. Without one, the card shows a photo placeholder. */
+    /** Photo in public/, e.g. /images/funksies/koffie-en-kenmekaar-saal.webp. Without one, the card shows a photo placeholder. */
     image: z.string().optional(),
     imageAlt: z.string().optional(),
     author: z.string().default('Pretoria Sakekamer'),

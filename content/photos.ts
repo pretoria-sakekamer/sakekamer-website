@@ -26,13 +26,6 @@ export const photos = {
     by: 'Niel de Villiers', byUrl: 'https://unsplash.com/@speedxo' + UTM,
     photoUrl: 'https://unsplash.com/photos/6uEOhDZyLm0' + UTM,
   },
-  funksie: {
-    src: img('https://images.unsplash.com/photo-1724866976376-4b217d29a462', 1800),
-    alt: 'Sakelui gesels by \'n netwerkfunksie',
-    width: 1800, height: 1013,
-    by: 'jimylloyd laumain', byUrl: 'https://unsplash.com/@jimylloyd' + UTM,
-    photoUrl: 'https://unsplash.com/photos/Tc1mBpMS-zs' + UTM,
-  },
   raadsaal: {
     src: img('https://images.unsplash.com/photo-1600405600807-e5e4ef54a96b', 2000),
     alt: 'Die Ou Raadsaal op Kerkplein, Pretoria',

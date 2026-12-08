@@ -11,7 +11,7 @@ export const nextEvent = {
   time: '08:00',
   venue: 'Centurion Gholfklub',
   description: "'n Maandelikse ontbyt met 'n gasspreker by die Centurion Gholfklub. Elke maand fokus op een pilaar, sodat jy oor die jaar die volle waarde sien.",
-  image: '/images/event-2.jpg',
+  image: '/images/funksies/koffie-en-kenmekaar-spreker.webp',
 };
 
 export const months = ['Jan', 'Feb', 'Mrt', 'Apr', 'Mei', 'Jun', 'Jul', 'Aug', 'Sep', 'Okt', 'Nov', 'Des'];

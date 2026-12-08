@@ -3,8 +3,8 @@ title: "Koffie-en-Kenmekaar: waar Pretoria se sakelui ontbyt eet"
 date: 2026-12-01
 kind: artikel
 excerpt: "Elke maand ontmoet lede en gaste mekaar oor ontbyt by die Centurion Gholfklub. So lyk 'n oggend by die Koffie-en-Kenmekaar."
-image: /images/event-2.jpg
-imageAlt: "Lede gesels by 'n Koffie-en-Kenmekaar-ontbyt"
+image: /images/funksies/koffie-en-kenmekaar-saal.webp
+imageAlt: "Lede en gaste by 'n Koffie-en-Kenmekaar van die Pretoria Sakekamer"
 ---
 
 Die Koffie-en-Kenmekaar is die hart van die Sakekamer: 'n maandelikse ontbyt met 'n gasspreker by die Centurion Gholfklub, om 08:00.

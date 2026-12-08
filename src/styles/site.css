@@ -651,3 +651,4 @@
 .widephoto--slim img{height:clamp(200px,28vw,380px);object-position:center 45%}
 .events__photo .photocredit{margin-top:12px}
 .widephoto--raadsaal img{object-position:center 28%}
+.ticket__img{object-position:20% 50%}
