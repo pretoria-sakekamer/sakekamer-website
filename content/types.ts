@@ -75,6 +75,8 @@ export interface DirectoryEntry {
   area?: string;
   /** The business's own website, e.g. "https://www.example.co.za/". */
   website?: string;
+  /** The demonstration entry: listed first with a "Voorbeeld" label and left out of the counts. */
+  example?: boolean;
 }
 
 /**

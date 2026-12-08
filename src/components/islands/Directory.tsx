@@ -1,10 +1,18 @@
 import { useMemo, useState } from 'react';
-import { directory, directorySectors } from '@content/directory';
+import { directory as members, directorySectors } from '@content/directory';
+import { profiles } from '@content/profiles';
+import type { DirectoryEntry } from '@content/types';
 import { contact } from '@content/site';
 import { Button } from '../ds/core/Button';
 import { Tag } from '../ds/core/Tag';
 import { Input } from '../ds/forms/Input';
 import { displayDomain, slugify } from '../../lib/slug';
+
+/** The demonstration profile is listed first, so visitors can see what a profile looks like. */
+const examples: DirectoryEntry[] = profiles
+  .filter(p => p.example)
+  .map(p => ({ name: p.name, sector: p.sector, area: p.area, website: p.website, example: true }));
+const directory = [...examples, ...members];
 
 /** Extra search words per sector, so "prokureur" finds Regte and "boekhouer" finds Finansies. */
 const sectorWords: Record<string, string> = {
@@ -32,8 +40,8 @@ export function Directory({ askHref, profileBase }: { askHref: string; profileBa
   const [sec, setSec] = useState<string>('Alles');
 
   const counts = useMemo(() => {
-    const m: Record<string, number> = { Alles: directory.length };
-    for (const r of directory) m[r.sector] = (m[r.sector] ?? 0) + 1;
+    const m: Record<string, number> = { Alles: members.length };
+    for (const r of members) m[r.sector] = (m[r.sector] ?? 0) + 1;
     return m;
   }, []);
 
@@ -57,13 +65,13 @@ export function Directory({ askHref, profileBase }: { askHref: string; profileBa
             <Tag key={s} selected={sec === s} onClick={() => setSec(s)}>{s}</Tag>
           ))}
         </div>
-        <p className="dir__count" aria-live="polite">{rows.length} {rows.length === 1 ? 'lid' : 'lede'}</p>
+        <p className="dir__count" aria-live="polite">{(n => `${n} ${n === 1 ? 'lid' : 'lede'}`)(rows.filter(r => !r.example).length)}</p>
         <div className="dir__list">
           {rows.map(r => {
             const profile = `${profileBase}/${slugify(r.name)}`;
             return (
-              <div key={r.name} className="dir__row">
-                <a className="dir__name" href={profile}>{r.name}</a>
+              <div key={r.name} className={r.example ? 'dir__row dir__row--example' : 'dir__row'}>
+                <a className="dir__name" href={profile}>{r.name}{r.example && <span className="dir__ex">Voorbeeld-profiel</span>}</a>
                 <span className="dir__meta">
                   <span className="dir__sector">{r.sector}</span>
                   {r.area && <span className="dir__area">{r.area}</span>}
