@@ -1,25 +1,46 @@
 import { useMemo, useState } from 'react';
-import { directory, sectors } from '@content/community';
+import { directory, directorySectors } from '@content/directory';
+import { contact } from '@content/site';
 import { Button } from '../ds/core/Button';
 import { Tag } from '../ds/core/Tag';
 import { Input } from '../ds/forms/Input';
-import { Placeholder } from '../site/Placeholder';
+
+/** Extra search words per sector, so "prokureur" finds Regte and "boekhouer" finds Finansies. */
+const sectorWords: Record<string, string> = {
+  'Bemarking en media': 'bemarking media advertensies radio ontwerp grafiese drukwerk promosie marketing design',
+  'Bou en eiendom': 'bou konstruksie eiendom eiendomme fasiliteite huur cement sement property',
+  Finansies: 'finansies boekhouer boekhouding rekenmeester belasting versekering makelaar beleggings finansiële beplanning forex tax insurance accounting',
+  Gasvryheid: 'gasvryheid akkommodasie lodge toerisme erfenis monument',
+  Gesondheid: 'gesondheid farmaseuties medies welstand wellness',
+  Handel: 'handel kleinhandel verspreiding verspreider winkel meubels brandstof retail',
+  IT: 'it sagteware software rekenaars netwerke stelsels tegnologie',
+  'Motor en vervoer': 'motor vervoer onderdele diesel lugvaart aviation voertuie',
+  "NPO's": 'npo npc nie-winsgewend liefdadigheid gemeenskap trust',
+  Nywerheid: 'nywerheid vervaardiging industrie afval',
+  Onderwys: 'onderwys opleiding akademie skool onderwysers',
+  'Professionele dienste': 'professionele dienste konsultant konsultasie advies menslike hulpbronne hr werwing risiko nakoming',
+  Regte: 'regte prokureur prokureurs advokaat regsdienste attorneys',
+};
 
 /**
  * Ledegids: search Input + sector Tags filter the member list.
- * Search matches name, sector and area (the prototype matched name only; "Bv. boekhouer, Centurion"
- * implies sector/area too). Empty state points visitors to Vra die Kamer.
- * TODO(content): replace the sample rows with the member list (CONTENT_TODO.md).
+ * Search matches name, sector (plus related words) and area. Empty state points visitors to Vra die Kamer.
  */
 export function Directory({ askHref }: { askHref: string }) {
   const [q, setQ] = useState('');
   const [sec, setSec] = useState<string>('Alles');
 
+  const counts = useMemo(() => {
+    const m: Record<string, number> = { Alles: directory.length };
+    for (const r of directory) m[r.sector] = (m[r.sector] ?? 0) + 1;
+    return m;
+  }, []);
+
   const rows = useMemo(() => {
     const terms = q.toLowerCase().split(/[\s,]+/).filter(Boolean);
     return directory.filter(r => {
       if (sec !== 'Alles' && r.sector !== sec) return false;
-      const hay = `${r.name} ${r.sector} ${r.area}`.toLowerCase();
+      const hay = `${r.name} ${r.sector} ${sectorWords[r.sector] ?? ''} ${r.area ?? ''}`.toLowerCase();
       return terms.every(t => hay.includes(t));
     });
   }, [q, sec]);
@@ -28,26 +49,30 @@ export function Directory({ askHref }: { askHref: string }) {
     <section className="bg-white dir">
       <div className="wrap">
         <div className="dir__top">
-          <Input label="Soek 'n lid of diens" placeholder="Bv. boekhouer, Centurion" type="search" value={q} onChange={e => setQ(e.target.value)} />
-          <Placeholder>gids-data uit ledelys</Placeholder>
+          <Input label="Soek 'n lid of diens" placeholder="Bv. prokureur, versekering, IT" type="search" value={q} onChange={e => setQ(e.target.value)} />
         </div>
         <div className="tags dir__tags" role="group" aria-label="Sektor">
-          {sectors.map(s => <Tag key={s} selected={sec === s} onClick={() => setSec(s)}>{s}</Tag>)}
+          {directorySectors.filter(s => counts[s]).map(s => (
+            <Tag key={s} selected={sec === s} onClick={() => setSec(s)}>{s}</Tag>
+          ))}
         </div>
-        <p className="sr-only" aria-live="polite">{rows.length} lede gevind</p>
+        <p className="dir__count" aria-live="polite">{rows.length} {rows.length === 1 ? 'lid' : 'lede'}</p>
         <div className="dir__list">
           {rows.map(r => (
             <div key={r.name} className="dir__row">
-              <span className="dir__name">{r.name} <Placeholder>naam</Placeholder></span>
+              <span className="dir__name">{r.name}</span>
               <span className="dir__meta">
                 <span className="dir__sector">{r.sector}</span>
-                <span className="dir__area">{r.area}</span>
+                {r.area && <span className="dir__area">{r.area}</span>}
               </span>
-              <span className="dir__btn"><Button size="sm" variant="ghost" iconRight="arrow-right" href={r.href ?? '#'} aria-label={`Profiel: ${r.name}`}>Profiel</Button></span>
+              {r.href && (
+                <span className="dir__btn"><Button size="sm" variant="ghost" iconRight="arrow-right" href={r.href} aria-label={`Webwerf: ${r.name}`}>Webwerf</Button></span>
+              )}
             </div>
           ))}
           {!rows.length && <p className="dir__empty">Geen lede gevind nie. Probeer <a href={askHref}>Vra die Kamer</a>.</p>}
         </div>
+        <p className="dir__note">Is jou besigheid nie gelys nie, of moet iets reggestel word? E-pos <a href={'mailto:' + contact.email}>{contact.email}</a>.</p>
       </div>
     </section>
   );

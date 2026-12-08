@@ -343,7 +343,7 @@
 
 /* ── Ledegids ───────────────────────────────────────────── */
 .dir{padding:56px 0 96px}
-.dir__top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.dir__top{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;align-items:end}
 .dir__tags{margin:20px 0 32px}
 .dir__list{border-top:var(--rule)}
 .dir__row{display:grid;grid-template-columns:2fr 1fr 1fr auto;grid-template-areas:"name sector area btn";gap:20px;align-items:center;padding:20px 0;border-bottom:1px solid var(--stone)}
@@ -354,6 +354,8 @@
 .dir__empty{padding:28px 0;margin:0;font:italic 400 18px var(--font-display);color:var(--text-muted)}
 .dir__empty a{color:var(--gold-700)}
 .dir__count{font:600 13px/1 var(--font-sans);color:var(--text-muted);margin:0 0 12px}
+.dir__note{margin:32px 0 0;font:400 15px/1.6 var(--font-sans);color:var(--text-muted)}
+.dir__note a{color:var(--navy-900)}
 
 /* ── Oor ons ────────────────────────────────────────────── */
 .layer{display:grid;grid-template-columns:160px 1fr;gap:32px;padding:30px 0;border-top:var(--rule)}

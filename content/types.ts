@@ -71,8 +71,9 @@ export interface EventFormat { title: string; when: string; text: string }
 export interface DirectoryEntry {
   name: string;
   sector: string;
-  area: string;
-  /** Profile URL in the member portal (to come). */
+  /** Area, e.g. "Centurion". Still to be collected from members. */
+  area?: string;
+  /** Business website or profile URL. Shows a "Webwerf" button when set. */
   href?: string;
 }
 

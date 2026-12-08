@@ -5,3 +5,4 @@ export * from './membership';
 export * from './community';
 export * from './events';
 export * from './faq';
+export * from './directory';

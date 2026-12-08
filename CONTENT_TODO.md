@@ -6,7 +6,7 @@ Every gold **PLEKHOUER** label on the site is listed here. Each label marks cont
 - **To hide every label at once** (only once this list is clear): set `PUBLIC_SHOW_PLACEHOLDERS=false` in Vercel → Project → Settings → Environment Variables.
 - **To find them in the code:** search for `<Placeholder` or `ph('`.
 
-There are 31 placeholders, matching the prototype one for one. Some repeat on the page, so the counts are shown.
+There were 31 placeholders, matching the prototype one for one. Some repeat on the page, so the counts are shown.
 
 ---
 
@@ -60,8 +60,8 @@ There are 31 placeholders, matching the prototype one for one. Some repeat on th
 
 | # | Label on site | What is needed | File |
 |---|---|---|---|
-| D1 | `gids-data uit ledelys` | The member directory data, either as an export of the member list or from the member portal | `content/community.ts` → `directory` |
-| D2 | `naam` (×8) | Real business names, which replace the sample "Besigheid 1–8" | `content/community.ts` → `directory` |
+| D1 | (no label) | The Ledegids now lists 93 member businesses from the 2026 member list. Still to do: confirm the sector of the 29 businesses under "Ander" and of the guessed ones, add each member's area and website, and confirm that members agree to be listed. The review spreadsheet `Ledegids_hersiening.xlsx` has a column for each. | `content/directory.ts` |
+| D2 | ~~`naam`~~ | Done: real business names replace "Besigheid 1–8". | `content/directory.ts` |
 
 ## Nuus (`/nuus`)
 
@@ -91,7 +91,7 @@ There are 31 placeholders, matching the prototype one for one. Some repeat on th
 - [ ] **Join** ("Sluit aan" / "Gesels") → membership platform or joining URL
 - [ ] **Member portal** URL for "Lede-portaal · Teken in" (`content/site.ts` → `portalUrl`)
 - [ ] **Renewal** URL
-- [ ] **Member profile** URLs for the "Profiel" buttons in the Ledegids (`content/community.ts` → `directory[].href`)
+- [ ] **Member websites** for the Ledegids. A "Webwerf" button appears when `href` is set (`content/directory.ts`)
 - [ ] **Privaatheid / POPIA / PAIA** pages or documents for the footer links
 
 **New copy to review.** The prototype had no wording for these, so the developer wrote it. Please check it, since the rest of the copy is final.

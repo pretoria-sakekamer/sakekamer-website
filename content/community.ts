@@ -1,4 +1,4 @@
-import { ph, type AboutLayer, type DirectoryEntry, type Stat, type TeamMember, type WantedAd } from './types';
+import { ph, type AboutLayer, type Stat, type TeamMember, type WantedAd } from './types';
 
 /** "Wie soek wat" examples. Members will post their own via the member portal. */
 export const wanted: WantedAd[] = [
@@ -42,17 +42,3 @@ export const chairQuote = {
   initials: 'JO',
   role: 'Voorsitter, Pretoria Sakekamer',
 };
-
-/** Directory sectors (filter tags). "Alles" = no filter. */
-export const sectors = ['Alles', 'Finansies', 'Regte', 'Bou en eiendom', 'Vervoer', 'Gasvryheid', 'IT', 'Vervaardiging'] as const;
-
-/**
- * Directory sample rows — PLEKHOUER until the member list is imported.
- * Mirrors the prototype's generated rows ("Besigheid 1…8").
- */
-const areas = ['Centurion', 'Pretoria-Oos', 'Hatfield', 'Menlo Park'];
-export const directory: DirectoryEntry[] = Array.from({ length: 8 }, (_, i) => ({
-  name: 'Besigheid ' + (i + 1),
-  sector: sectors[1 + (i % 7)],
-  area: areas[i % 4],
-}));
