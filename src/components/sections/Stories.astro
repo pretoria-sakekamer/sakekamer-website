@@ -1,22 +1,25 @@
 ---
-/** Home §7: member stories (2:1:1 grid). All content is placeholder until stories are supplied. */
+/**
+ * Home §7: "Pretoria se stories" (2:1:1 grid). Shows three posts from Nuus (src/content/nuus):
+ * those marked `featured: true` first, then the newest.
+ */
 import { Kicker } from '../site/Kicker';
-import { Placeholder } from '../site/Placeholder';
-const cards = [true, false, false];
+import { NewsCard } from '../site/NewsCard';
+import { Button } from '../ds/core/Button';
+import { getHomePosts, toCard } from '../../lib/news';
+import { localizePath, type Locale } from '../../i18n';
+interface Props { lang: Locale }
+const { lang } = Astro.props;
+const base = localizePath('/nuus', lang);
+const posts = (await getHomePosts()).map(toCard);
 ---
 <section class="bg-paper py-112">
   <div class="wrap">
     <Kicker n="7">Pretoria se stories</Kicker>
     <h2 class="h-m stories__h">Te veel van Pretoria se sakestories word nooit vertel nie. Ons vertel hulle.</h2>
     <div class="stories__grid">
-      {cards.map(big => (
-        <article class:list={['story', { 'story--big': big }]}>
-          <div class="story__img"><Placeholder>ledefoto</Placeholder></div>
-          <div class="eyebrow">Ledeverhaal · <Placeholder>pilaar</Placeholder></div>
-          <h3 class="story__t">Hoe een verwysing <Placeholder>besigheid</Placeholder> se jaar verander het</h3>
-          <p class="story__p"><Placeholder>Kort ledeverhaal: probleem, wie gehelp het, uitkoms</Placeholder></p>
-        </article>
-      ))}
+      {posts.map((p, i) => <NewsCard post={p} href={`${base}/${p.slug}`} big={i === 0} />)}
     </div>
+    <div class="stories__more"><Button variant="secondary" href={base}>Al die nuus en ledekolligte</Button></div>
   </div>
 </section>

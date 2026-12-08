@@ -44,9 +44,20 @@ npm run build     # type check + static build into dist/
 | `/funksies` | Funksies | `Pages.jsx` (EventsPage) |
 | `/ledegids` | Ledegids | `Pages.jsx` (DirectoryPage) |
 | `/oor-ons` | Oor ons | `Pages.jsx` (AboutPage) |
+| `/nuus`, `/nuus/<slug>` | Nuus: articles and ledekolligte | New. One Markdown file per post in `src/content/nuus/` |
 | `/vrae` | Vrae (FAQ) | New. Grew out of "Vrae wat lede vra" on Lidmaatskap; questions in `content/faq.ts` |
 
 Each route also exists under `/en/` (for example `/en/lidmaatskap`). Those pages show the Afrikaans content with an "English version coming soon" banner. They are marked `noindex` and left out of the sitemap until the English copy arrives.
+
+## Nuus (articles and ledekolligte)
+
+Each post is a Markdown file in `src/content/nuus/`. The file name becomes the URL, so `src/content/nuus/my-storie.md` is published at `/nuus/my-storie`.
+
+- **Fields.** The frontmatter fields are defined and validated in `src/content.config.ts`:
+  - required: `title`, `date`, `kind` (`artikel` or `ledekollig`) and `excerpt`
+  - optional: `pillar`, `image` and `imageAlt`, `featured`, `draft`
+- **Home page.** "Pretoria se stories" shows three posts: those with `featured: true` first, then the newest.
+- **Unpublished files.** A file whose name starts with `_`, or that has `draft: true`, is not published. Copy `_ledekollig-sjabloon.md` to start a ledekollig.
 
 ## Placeholders
 

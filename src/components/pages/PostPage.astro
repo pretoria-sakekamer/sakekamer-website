@@ -1,0 +1,61 @@
+---
+import { render } from 'astro:content';
+import { Kicker } from '../site/Kicker';
+import { NewsCard } from '../site/NewsCard';
+import { Button } from '../ds/core/Button';
+import JoinSteps from '../sections/JoinSteps.astro';
+import { formatDate, getPosts, kindLabel, toCard, type Post } from '../../lib/news';
+import { localizePath, type Locale } from '../../i18n';
+import { site } from '@content/site';
+interface Props { lang: Locale; post: Post }
+const { lang, post } = Astro.props;
+const d = post.data;
+const { Content } = await render(post);
+const base = localizePath('/nuus', lang);
+const more = (await getPosts()).filter(p => p.id !== post.id).slice(0, 3).map(toCard);
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: d.title,
+  description: d.excerpt,
+  datePublished: d.date.toISOString().slice(0, 10),
+  inLanguage: 'af',
+  author: { '@type': 'Organization', name: d.author },
+  publisher: { '@type': 'Organization', name: site.name },
+  ...(d.image ? { image: new URL(d.image, Astro.site).href } : {}),
+};
+---
+<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+<article class="post">
+  <header class="bg-paper post__head">
+    <div class="wrap post__wrap">
+      <Kicker>{kindLabel[d.kind]}{d.pillar ? ` · ${d.pillar}` : ''}</Kicker>
+      <h1 class="post__h">{d.title}</h1>
+      <p class="post__lede">{d.excerpt}</p>
+      <p class="post__meta"><time datetime={d.date.toISOString().slice(0, 10)}>{formatDate(d.date)}</time> · {d.author}</p>
+    </div>
+  </header>
+  {d.image && (
+    <div class="wrap post__imgwrap">
+      <img class="post__img" src={d.image} alt={d.imageAlt ?? ''} />
+    </div>
+  )}
+  <div class="wrap post__wrap post__body prose">
+    <Content />
+    <p class="post__back"><a href={base}>← Terug na Nuus</a></p>
+  </div>
+</article>
+{more.length > 0 && (
+  <section class="bg-paper py-96">
+    <div class="wrap">
+      <div class="post__morehead">
+        <h2 class="h-m">Meer stories</h2>
+        <Button variant="secondary" href={base}>Al die nuus</Button>
+      </div>
+      <div class="nuus__grid nuus__grid--3">
+        {more.map(p => <NewsCard post={p} href={`${base}/${p.slug}`} />)}
+      </div>
+    </div>
+  </section>
+)}
+<JoinSteps lang={lang} />

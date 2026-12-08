@@ -34,10 +34,7 @@ There are 31 placeholders, matching the prototype one for one. Some repeat on th
 | H15 | `lidprys` | Member price for the breakfast | `src/components/sections/NextEdition.astro` |
 | H16 | `volle prys` | Guest price for the breakfast | `src/components/sections/NextEdition.astro` |
 | H17 | `portret` (dark) | Portrait of the chairman | `src/components/sections/Voice.astro` |
-| H18 | `ledefoto` (×3) | Photo for each member story | `src/components/sections/Stories.astro` |
-| H19 | `pilaar` (×3) | Pillar each story belongs to | `src/components/sections/Stories.astro` |
-| H20 | `besigheid` (×3) | Business name in each story title | `src/components/sections/Stories.astro` |
-| H21 | `Kort ledeverhaal: …` (×3) | Short story text: the problem, who helped, the outcome | `src/components/sections/Stories.astro` |
+| H18–H21 | ~~`ledefoto`, `pilaar`, `besigheid`, `Kort ledeverhaal`~~ | Replaced: "Pretoria se stories" now shows three posts from Nuus. Real member stories are written as ledekolligte (see Nuus below). | `src/content/nuus/` |
 | H22 | `bevestig aanbod` (dark) | Confirm step iii, "'n direkteur stel jou aan drie lede voor". Shown on Home, Wat jy kry and Lidmaatskap. | `src/components/sections/JoinSteps.astro` |
 
 ## Wat jy kry (`/wat-jy-kry`)
@@ -65,6 +62,13 @@ There are 31 placeholders, matching the prototype one for one. Some repeat on th
 |---|---|---|---|
 | D1 | `gids-data uit ledelys` | The member directory data, either as an export of the member list or from the member portal | `content/community.ts` → `directory` |
 | D2 | `naam` (×8) | Real business names, which replace the sample "Besigheid 1–8" | `content/community.ts` → `directory` |
+
+## Nuus (`/nuus`)
+
+| # | Label on site | What is needed | File |
+|---|---|---|---|
+| N1 | `foto` (×3) | A photo for "Ses pilare, een netwerk", "Vra die Kamer" and "SakeKollig". Add `image:` and `imageAlt:` to the article's frontmatter. | `src/content/nuus/*.md` |
+| N2 | (no label) | The first ledekolligte. The "Ledekolligte" filter on /nuus shows "Die eerste ledekolligte kom binnekort." until one exists. Start from `src/content/nuus/_ledekollig-sjabloon.md`. | `src/content/nuus/` |
 
 ## Oor ons (`/oor-ons`)
 
@@ -98,6 +102,7 @@ There are 31 placeholders, matching the prototype one for one. Some repeat on th
 - **The Vrae page (`/vrae`).** It has 20 questions in five categories, in `content/faq.ts`. Four answers are the prototype's final copy and are marked `final: true`. The other 16 are new and need review. Please check these facts in particular:
   - The two policies the answers repeat: a director introduces new members to three members in their first month (H22), and Vra die Kamer is open from the Koppel tier.
   - The booking flow described in "Hoe bespreek ek 'n plek?".
+- **The five Nuus articles** in `src/content/nuus/`: "Welkom by die Pretoria Sakekamer se nuwe webwerf", "Ses pilare, een netwerk", "Vra die Kamer: 'n mens, nie 'n stelsel nie", "Koffie-en-Kenmekaar: waar Pretoria se sakelui ontbyt eet" and "SakeKollig: laat ons jou besigheid se storie vertel". They only use facts already on the site. The publish dates (28 November to 8 December 2026) are suggestions.
 - Toast after Vra die Kamer: "Dankie! Ons het jou vraag ontvang." / "Binne 48 uur sal die Sakekamer met jou kontak maak."
 - Toast after the newsletter sign-up: "Dankie! Jy is ingeteken." / "Die nuusbrief kom elke maand na jou inkassie."
 - Form error messages in `src/lib/forms.ts`, for example "Voer asseblief 'n geldige e-posadres in."

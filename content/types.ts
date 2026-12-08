@@ -13,7 +13,7 @@ export const ph = (label: string): Placeholder => ({ placeholder: label });
 export const isPlaceholder = (v: unknown): v is Placeholder =>
   typeof v === 'object' && v !== null && 'placeholder' in v;
 
-export type RouteKey = 'tuis' | 'waarde' | 'lidmaatskap' | 'funksies' | 'ledegids' | 'oor' | 'vrae';
+export type RouteKey = 'tuis' | 'waarde' | 'lidmaatskap' | 'funksies' | 'ledegids' | 'nuus' | 'oor' | 'vrae';
 
 export interface NavItem { key: RouteKey; label: string; slug: string }
 

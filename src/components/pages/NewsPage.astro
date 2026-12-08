@@ -1,0 +1,19 @@
+---
+import PageHead from '../sections/PageHead.astro';
+import JoinSteps from '../sections/JoinSteps.astro';
+import { NewsList } from '../islands/NewsList';
+import { getPosts, toCard } from '../../lib/news';
+import { localizePath, type Locale } from '../../i18n';
+interface Props { lang: Locale }
+const { lang } = Astro.props;
+const posts = (await getPosts()).map(toCard);
+---
+<PageHead kicker="Nuus" sub="Artikels oor die Sakekamer en ons funksies, en ledekolligte: die stories van ons lede se besighede.">
+  Pretoria se<br /><i class="em-gold">sakestories.</i>
+</PageHead>
+<section class="bg-white py-96">
+  <div class="wrap">
+    <NewsList client:idle posts={posts} base={localizePath('/nuus', lang)} />
+  </div>
+</section>
+<JoinSteps lang={lang} />
