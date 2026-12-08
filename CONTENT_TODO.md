@@ -76,7 +76,7 @@ There were 31 placeholders, matching the prototype one for one. Some repeat on t
 
 | # | Label on site | What is needed | File |
 |---|---|---|---|
-| A1 | `portret` (×7) | Board and management portraits, 4:5. Add each as `portrait` on the team member. | `content/community.ts` → `team` |
+| A1 | ~~`portret` (×7)~~ | Done: board and management portraits are in `public/images/span/`. | `content/community.ts` → `team` |
 | A2 | `jaarverslag (PDF)` | Annual report | `src/components/pages/AboutPage.astro` |
 | A3 | `grondwet en beleid` | Constitution and policies | `src/components/pages/AboutPage.astro` |
 | A4 | `PAIA-handleiding` | PAIA manual | `src/components/pages/AboutPage.astro` |

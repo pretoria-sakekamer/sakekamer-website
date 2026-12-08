@@ -10,13 +10,13 @@ export const wanted: WantedAd[] = [
 
 /** Board and management. Portraits still to come (PLEKHOUER). */
 export const team: TeamMember[] = [
-  { name: 'Janhendrik Oosthuizen', role: 'Voorsitter · Direksielid' },
-  { name: 'Marna Bouwer', role: 'Ondervoorsitter · Direksielid' },
-  { name: 'Carlo du Plessis', role: 'Direksielid' },
-  { name: 'Adv. Johan Ebersohn', role: 'Direksielid' },
-  { name: 'Tiaan van Dyk', role: 'Bestuurslid' },
-  { name: 'Christo Bester', role: 'Bestuurslid' },
-  { name: 'Brigit Becker', role: 'Administratiewe assistent' },
+  { name: 'Janhendrik Oosthuizen', role: 'Voorsitter · Direksielid', portrait: '/images/span/janhendrik-oosthuizen.webp' },
+  { name: 'Marna Bouwer', role: 'Ondervoorsitter · Direksielid', portrait: '/images/span/marna-bouwer.webp' },
+  { name: 'Carlo du Plessis', role: 'Direksielid', portrait: '/images/span/carlo-du-plessis.webp' },
+  { name: 'Adv. Johan Ebersohn', role: 'Direksielid', portrait: '/images/span/johan-ebersohn.webp' },
+  { name: 'Tiaan van Dyk', role: 'Bestuurslid', portrait: '/images/span/tiaan-van-dyk.webp' },
+  { name: 'Christo Bester', role: 'Bestuurslid', portrait: '/images/span/christo-bester.webp' },
+  { name: 'Brigit Becker', role: 'Administratiewe assistent', portrait: '/images/span/brigit-becker.webp' },
 ];
 
 export const founders = 'Met dank aan Fergus Ferguson, wat as een van die stigterslede, die Pretoria Sakekamer in 2023 van nuuts af gebou het.';

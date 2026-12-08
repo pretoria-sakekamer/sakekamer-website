@@ -21,7 +21,7 @@ import { aboutLayers, founders, team } from '@content/community';
       {team.map(m => (
         <div class="person">
           {m.portrait
-            ? <img class="person__img" src={m.portrait} alt={m.name} loading="lazy" />
+            ? <img class="person__img" src={m.portrait} alt={`Portret van ${m.name}`} width="800" height="1000" loading="lazy" decoding="async" />
             : <div class="person__img person__img--empty"><Placeholder>portret</Placeholder></div>}
           <div class="person__name">{m.name}</div>
           <div class="person__role">{m.role}</div>
