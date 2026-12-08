@@ -1,0 +1,24 @@
+---
+/**
+ * Tydelike webwerf: groot kennisgewing dat die volle nuwe webwerf (en ander nuus) binnekort kom.
+ * Gebruik op die tuisblad, Lidmaatskap en Funksies.
+ */
+import { Button } from '../ds/core/Button';
+import { contact } from '@content/site';
+interface Props { kicker: string; title: string; em: string; text: string; cta?: boolean }
+const { kicker, title, em, text, cta = true } = Astro.props;
+---
+<section class="announce bg-ink" aria-labelledby="announce-h">
+  <img class="announce__sky" src="/illustrations/pretoria-skyline.svg" alt="" width="1600" height="220" aria-hidden="true" />
+  <div class="wrap announce__in">
+    <div class="eyebrow announce__k">{kicker}</div>
+    <h2 class="announce__h" id="announce-h">{title}<br /><i class="em-gold">{em}</i></h2>
+    <p class="announce__p">{text}</p>
+    {cta && (
+      <div class="btn-row">
+        <Button iconRight="arrow-right" onDark href={'mailto:' + contact.email}>E-pos ons</Button>
+        <Button variant="secondary" onDark href={'tel:' + contact.phone.replace(/\s/g, '')}>{`Bel ${contact.phone}`}</Button>
+      </div>
+    )}
+  </div>
+</section>

@@ -12,8 +12,6 @@ export const faqCategories: FaqCategory[] = [
     title: 'Lidmaatskap',
     items: [
       { q: 'Wie kan lid word van die Pretoria Sakekamer?', a: "Elke besigheid in Pretoria, van eenmansake tot korporatiewe maatskappye. NPO's en individue kan op die Gemeenskap-vlak aansluit." },
-      { q: 'Hoeveel kos lidmaatskap?', a: 'Daar is vyf vlakke, van R100 tot R6 000 per maand. Op die Lidmaatskap-bladsy sien jy presies wat elke vlak insluit.' },
-      { q: 'Watter vlak pas by my besigheid?', a: 'Kies volgens wat jy wil bereik. Koppel is vir klein besighede wat wil netwerk en leer, Groei voeg mentorskap en werkswinkels by, en Vennoot en Hoofvennoot is vir gevestigde en korporatiewe besighede. Die sakrekenaar op die Lidmaatskap-bladsy wys wat lidmaatskap vir jou werd is.' },
       { q: 'Hoe betaal ek?', a: 'Per debietorder, EFT of jaarliks vooruit met 10% afslag.', final: true },
     ],
   },

@@ -1,14 +1,19 @@
 ---
 import JoinSteps from '../sections/JoinSteps.astro';
 import { MembershipTiers } from '../islands/MembershipTiers';
-import { Calculator } from '../islands/Calculator';
+import Announcement from '../sections/Announcement.astro';
 import { Button } from '../ds/core/Button';
 import { localizePath, type Locale } from '../../i18n';
 interface Props { lang: Locale }
 const { lang } = Astro.props;
 ---
+<Announcement
+  kicker="Lidmaatskap · Vroeg in 2027"
+  title="Nuwe lidmaatskapkategorieë"
+  em="en voordele kom vroeg in 2027."
+  text="Ons stel vroeg in 2027 die nuwe lidmaatskapkategorieë en -voordele bekend. Wil jy intussen lid word of meer weet? Kontak ons gerus."
+/>
 <MembershipTiers client:load />
-<Calculator client:idle joinHref={localizePath('/lidmaatskap', lang) + '#vlakke'} />
 <section class="bg-white py-96">
   <div class="wrap photosplit">
     <img class="photosplit__img photosplit__img--land" src="/images/funksies/koffie-en-kenmekaar-spreker.webp" alt="'n Gasspreker by 'n Koffie-en-Kenmekaar van die Pretoria Sakekamer" width="1800" height="1350" loading="lazy" decoding="async" />

@@ -1,25 +1,21 @@
 ---
+/** Tydelike tuisblad: hero, kennisgewing oor die volle webwerf, pilare, voorsitter, aansluit. */
 import Hero from '../sections/Hero.astro';
+import Announcement from '../sections/Announcement.astro';
 import PillarIndex from '../sections/PillarIndex.astro';
-import Proof from '../sections/Proof.astro';
-import WhoWants from '../sections/WhoWants.astro';
-import NextEdition from '../sections/NextEdition.astro';
 import Voice from '../sections/Voice.astro';
-import Stories from '../sections/Stories.astro';
 import JoinSteps from '../sections/JoinSteps.astro';
-import { AskTheChamber } from '../islands/AskTheChamber';
-import { Calculator } from '../islands/Calculator';
-import { localizePath, type Locale } from '../../i18n';
+import type { Locale } from '../../i18n';
 interface Props { lang: Locale }
 const { lang } = Astro.props;
 ---
 <Hero lang={lang} />
-<AskTheChamber client:idle />
+<Announcement
+  kicker="Nuwe webwerf · Vroeg in 2027"
+  title="Die volle nuwe webwerf"
+  em="kom vroeg in 2027."
+  text="Saam met die nuwe webwerf stel ons ook die nuwe lidmaatskapkategorieë en voordele vroeg in 2027 bekend. Intussen is ons net 'n e-pos of oproep weg."
+/>
 <PillarIndex />
-<Proof />
-<Calculator client:idle joinHref={localizePath('/lidmaatskap', lang) + '#vlakke'} />
-<WhoWants lang={lang} />
-<NextEdition />
 <Voice />
-<Stories lang={lang} />
 <JoinSteps lang={lang} />
