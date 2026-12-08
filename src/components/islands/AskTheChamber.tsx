@@ -55,7 +55,7 @@ export function AskTheChamber() {
   return (
     <section className="bg-ink py-96" id="vra-die-kamer" aria-labelledby="vra-label">
       <div className="wrap">
-        <Kicker n="1" dark>Vra die Kamer · SakeKoppel</Kicker>
+        <Kicker n="1" dark>Vra die Kamer · SakeNetwerk</Kicker>
         <div className="ask__grid">
           <form onSubmit={onAsk}>
             <label htmlFor="vra" id="vra-label" className="ask__label">Ek het hulp nodig met</label>

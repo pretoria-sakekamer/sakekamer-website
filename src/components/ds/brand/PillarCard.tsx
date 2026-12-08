@@ -5,7 +5,7 @@ import { Icon, type IconName } from '../core/Icon';
 export interface PillarCardProps {
   /** Lucide icon name. */
   icon: IconName;
-  /** Pillar name, e.g. "SakeKoppel". */
+  /** Pillar name, e.g. "SakeNetwerk". */
   name: string;
   title?: ReactNode;
   description?: ReactNode;

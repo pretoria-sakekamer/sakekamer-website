@@ -20,7 +20,7 @@ export interface NavItem { key: RouteKey; label: string; slug: string }
 export interface Pillar {
   /** Ordinal, e.g. "01". */
   n: string;
-  /** SAKEPULS pillar name, e.g. "SakeKoppel". */
+  /** SAKEPULS pillar name, e.g. "SakeNetwerk". */
   name: string;
   /** One-line promise shown in the accordion row. */
   line: string;
