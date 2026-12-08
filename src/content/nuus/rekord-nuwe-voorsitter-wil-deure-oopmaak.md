@@ -3,8 +3,9 @@ title: "In Rekord: nuwe voorsitter wil deure oopmaak vir Pretoria"
 date: 2026-12-07
 kind: artikel
 excerpt: "Rekord het met Janhendrik Oosthuizen, die Sakekamer se nuwe voorsitter, gesels oor sy visie: tasbare waarde vir lede, meer sigbaarheid vir Pretoria se besighede en 'n sakegemeenskap wat verantwoordelikheid neem."
-image: /images/nuus/rekord-nuwe-voorsitter.webp
-imageAlt: "Janhendrik Oosthuizen, voorsitter van die Pretoria Sakekamer, met die aanhaling: 'n Sakekamer is net so sterk as die verskil wat dit in sy lede se besighede maak."
+image: /images/nuus/rekord-janhendrik-oosthuizen.webp
+imageAlt: "Janhendrik Oosthuizen, voorsitter van die Pretoria Sakekamer, glimlaggend by 'n buitelug-onthaalplek"
+imageCredit: "Foto: Elize Parker, Rekord"
 featured: true
 ---
 
