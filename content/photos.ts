@@ -13,11 +13,11 @@ export const photos = {
     photoUrl: 'https://unsplash.com/photos/TkGpiWwcDk8' + UTM,
   },
   gesprek: {
-    src: img('https://images.unsplash.com/photo-1573497491208-6b1acb260507', 1200),
-    alt: 'Twee sakevroue in gesprek by \'n tafel',
-    width: 1200, height: 800,
+    src: img('https://images.unsplash.com/photo-1573496267526-08a69e46a409', 1200),
+    alt: 'Twee sakevroue in gesprek by \'n vergadertafel',
+    width: 1200, height: 801,
     by: 'Christina @ wocintechchat.com', byUrl: 'https://unsplash.com/@wocintechchat' + UTM,
-    photoUrl: 'https://unsplash.com/photos/LQ1t-8Ms5PY' + UTM,
+    photoUrl: 'https://unsplash.com/photos/4PU-OC8sW98' + UTM,
   },
   jakarandas: {
     src: img('https://images.unsplash.com/photo-1713011640773-4fe7314fac27', 2000),
@@ -32,6 +32,13 @@ export const photos = {
     width: 1800, height: 1013,
     by: 'jimylloyd laumain', byUrl: 'https://unsplash.com/@jimylloyd' + UTM,
     photoUrl: 'https://unsplash.com/photos/Tc1mBpMS-zs' + UTM,
+  },
+  raadsaal: {
+    src: img('https://images.unsplash.com/photo-1600405600807-e5e4ef54a96b', 2000),
+    alt: 'Die Ou Raadsaal op Kerkplein, Pretoria',
+    width: 2000, height: 1500,
+    by: 'Kyle-Philip Coulson', byUrl: 'https://unsplash.com/@kp_coulson' + UTM,
+    photoUrl: 'https://unsplash.com/photos/DfnJWjK63gQ' + UTM,
   },
 } satisfies Record<string, Photo>;
 

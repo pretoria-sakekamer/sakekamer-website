@@ -6,6 +6,7 @@ import { aboutLayers, founders, team } from '@content/community';
 import { photos } from '@content/photos';
 import PhotoCredit from '../site/PhotoCredit.astro';
 const pta = photos.pretoria;
+const rs = photos.raadsaal;
 ---
 <PageHead kicker="Oor ons">Ons glo in Pretoria.<br /><i class="em-gold">Ons glo in haar mense.</i></PageHead>
 <figure class="widephoto">
@@ -21,6 +22,10 @@ const pta = photos.pretoria;
     </dl>
   </div>
 </section>
+<figure class="widephoto widephoto--slim widephoto--raadsaal">
+  <img src={rs.src} alt={rs.alt} width={rs.width} height={rs.height} loading="lazy" decoding="async" />
+  <div class="wrap"><PhotoCredit photo={rs}>Die Ou Raadsaal op Kerkplein, in die hart van Pretoria. </PhotoCredit></div>
+</figure>
 <section class="bg-paper py-96">
   <div class="wrap">
     <Kicker>Die bestuur</Kicker>
