@@ -1,7 +1,7 @@
 import type { CSSProperties } from 'react';
 import {
   ArrowLeftRight, ArrowRight, Calendar, Check, ChevronDown, CircleAlert, CircleCheck, Clock,
-  Globe, GraduationCap, Handshake, Info, Landmark, Mail, MapPin, Menu, MonitorSmartphone,
+  Globe, GraduationCap, Handshake, Info, Landmark, Mail, MapPin, Menu, MessageCircle, MonitorSmartphone,
   Phone, Search, TrendingUp, X, type LucideIcon,
 } from 'lucide-react';
 
@@ -27,6 +27,7 @@ const ICONS = {
   mail: Mail,
   'map-pin': MapPin,
   menu: Menu,
+  'message-circle': MessageCircle,
   'monitor-smartphone': MonitorSmartphone,
   phone: Phone,
   search: Search,
