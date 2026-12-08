@@ -2,7 +2,7 @@
 import JoinSteps from '../sections/JoinSteps.astro';
 import { MembershipTiers } from '../islands/MembershipTiers';
 import { Calculator } from '../islands/Calculator';
-import { Faq } from '../islands/Faq';
+import { Button } from '../ds/core/Button';
 import { localizePath, type Locale } from '../../i18n';
 interface Props { lang: Locale }
 const { lang } = Astro.props;
@@ -10,9 +10,12 @@ const { lang } = Astro.props;
 <MembershipTiers client:load />
 <Calculator client:idle joinHref={localizePath('/lidmaatskap', lang) + '#vlakke'} />
 <section class="bg-paper py-96">
-  <div class="wrap faq__wrap">
+  <div class="wrap faqlink">
     <h2 class="h-m">Vrae wat lede vra</h2>
-    <Faq client:idle />
+    <div>
+      <p>Hoe betaal ek? Mag ek eers as gas kom? Ons antwoord die vrae wat lede die meeste vra.</p>
+      <Button variant="secondary" href={localizePath('/vrae', lang)}>Sien al die vrae</Button>
+    </div>
   </div>
 </section>
 <JoinSteps lang={lang} />

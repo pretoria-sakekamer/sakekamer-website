@@ -13,7 +13,7 @@ export const ph = (label: string): Placeholder => ({ placeholder: label });
 export const isPlaceholder = (v: unknown): v is Placeholder =>
   typeof v === 'object' && v !== null && 'placeholder' in v;
 
-export type RouteKey = 'tuis' | 'waarde' | 'lidmaatskap' | 'funksies' | 'ledegids' | 'oor';
+export type RouteKey = 'tuis' | 'waarde' | 'lidmaatskap' | 'funksies' | 'ledegids' | 'oor' | 'vrae';
 
 export interface NavItem { key: RouteKey; label: string; slug: string }
 
@@ -53,7 +53,14 @@ export interface TeamMember { name: string; role: string; portrait?: string }
 
 export interface Contact { phone: string; email: string; area: string }
 
-export interface Faq { q: string; a: string }
+export interface Faq {
+  q: string;
+  a: string;
+  /** True when the answer is final copy from the prototype; otherwise it is new copy to review. */
+  final?: boolean;
+}
+
+export interface FaqCategory { id: string; title: string; items: Faq[] }
 
 export interface Stat { value: Placeholder | string; label: string }
 

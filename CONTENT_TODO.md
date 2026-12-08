@@ -95,6 +95,9 @@ There are 31 placeholders, matching the prototype one for one. Some repeat on th
 - SakeNetwerk pillar (renamed from SakeKoppel): subtitle "Van handdruk tot kliënt", body "Ons skep netwerkgeleenthede en stel relevante besighede aan mekaar voor, sodat 'n handdruk 'n kliënt kan word. Plus Vra die Kamer, 'n ledegids en verwysings tussen lede." and members-only line "Persoonlike voorstellings, die gids en verwysings". In `content/pillars.ts`.
 - SakeKollig pillar (renamed from SakeDigitaal): subtitle "Jou storie, ons platforms", body "Ons help lede om hul stories te vertel deur ons medianetwerke: ledekolligte, sosiale media en die nuusbrief." and "Binnekort: Ledepodsending" (a podcast is a suggestion only; confirm or replace). In `content/pillars.ts`.
 - SakeSkool pillar: "Ook praktiese digitale werkswinkels." added to the body, and "Binnekort" is now "Mikro-leer-akademie en KI-gereedskap vir lede" (both moved from SakeDigitaal). In `content/pillars.ts`.
+- **The Vrae page (`/vrae`).** It has 20 questions in five categories, in `content/faq.ts`. Four answers are the prototype's final copy and are marked `final: true`. The other 16 are new and need review. Please check these facts in particular:
+  - The two policies the answers repeat: a director introduces new members to three members in their first month (H22), and Vra die Kamer is open from the Koppel tier.
+  - The booking flow described in "Hoe bespreek ek 'n plek?".
 - Toast after Vra die Kamer: "Dankie! Ons het jou vraag ontvang." / "Binne 48 uur sal die Sakekamer met jou kontak maak."
 - Toast after the newsletter sign-up: "Dankie! Jy is ingeteken." / "Die nuusbrief kom elke maand na jou inkassie."
 - Form error messages in `src/lib/forms.ts`, for example "Voer asseblief 'n geldige e-posadres in."

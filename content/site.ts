@@ -7,6 +7,7 @@ export const nav: NavItem[] = [
   { key: 'funksies', label: 'Funksies', slug: '/funksies' },
   { key: 'ledegids', label: 'Ledegids', slug: '/ledegids' },
   { key: 'oor', label: 'Oor ons', slug: '/oor-ons' },
+  { key: 'vrae', label: 'Vrae', slug: '/vrae' },
 ];
 
 export const contact: Contact = { phone: '063 952 1341', email: 'admin@pretoriasake.co.za', area: 'Centurion, Pretoria' };

@@ -1,0 +1,41 @@
+---
+import PageHead from '../sections/PageHead.astro';
+import JoinSteps from '../sections/JoinSteps.astro';
+import { Faq } from '../islands/Faq';
+import { faqCategories } from '@content/faq';
+import { contact } from '@content/site';
+import type { Locale } from '../../i18n';
+interface Props { lang: Locale }
+const { lang } = Astro.props;
+
+/** FAQPage structured data, so search engines can show the questions. */
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  inLanguage: 'af',
+  mainEntity: faqCategories.flatMap(c => c.items.map(f => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  }))),
+};
+---
+<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+<PageHead kicker="Vrae" sub="Alles wat jy wil weet oor lidmaatskap, aansluit, funksies en wat die Sakekamer vir jou besigheid doen.">
+  Vrae wat<br /><i class="em-gold">lede vra.</i>
+</PageHead>
+<section class="bg-white py-96">
+  <div class="wrap">
+    <nav class="faqcats" aria-label="Kategorieë">
+      {faqCategories.map(c => <a href={'#' + c.id}>{c.title}</a>)}
+    </nav>
+    {faqCategories.map((c, i) => (
+      <div class="faq__wrap faqcat" id={c.id}>
+        <h2 class="h-m">{c.title}</h2>
+        <Faq client:idle items={c.items} idPrefix={'vraag-' + c.id} defaultOpen={i === 0 ? 0 : -1} />
+      </div>
+    ))}
+    <p class="faqmore">Nog 'n vraag? Bel ons by <a href={'tel:' + contact.phone.replace(/\s/g, '')}>{contact.phone}</a> of e-pos <a href={'mailto:' + contact.email}>{contact.email}</a>.</p>
+  </div>
+</section>
+<JoinSteps lang={lang} />

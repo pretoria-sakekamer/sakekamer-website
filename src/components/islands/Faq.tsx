@@ -1,14 +1,22 @@
 import { useState } from 'react';
-import { faqs } from '@content/membership';
+import type { Faq as FaqItem } from '@content/types';
 
-/** "Vrae wat lede vra" — one-open-at-a-time accordion; the first question starts open. */
-export function Faq() {
-  const [open, setOpen] = useState(0);
+interface Props {
+  items: FaqItem[];
+  /** Prefix for the answer ids, unique per accordion on the page. */
+  idPrefix: string;
+  /** Index of the question that starts open; -1 for none. */
+  defaultOpen?: number;
+}
+
+/** FAQ accordion: one question open at a time. */
+export function Faq({ items, idPrefix, defaultOpen = -1 }: Props) {
+  const [open, setOpen] = useState(defaultOpen);
   return (
     <div className="faq">
-      {faqs.map((f, i) => {
+      {items.map((f, i) => {
         const on = open === i;
-        const id = 'vraag-' + i;
+        const id = `${idPrefix}-${i}`;
         return (
           <div key={f.q} className="faq__item">
             <h3 className="faq__q">

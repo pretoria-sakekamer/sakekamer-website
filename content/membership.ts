@@ -1,4 +1,4 @@
-import type { Faq, JoinStep, Tier, TierFeature } from './types';
+import type { JoinStep, Tier, TierFeature } from './types';
 
 /**
  * Membership tiers (strategy document). Monthly prices are the board's proposal —
@@ -31,13 +31,6 @@ export const tierFeatures: TierFeature[] = [
   { label: 'Erkenning as vennoot', min: 4 },
   { label: "'n Direkteur as persoonlike skakel", min: 5 },
   { label: 'Borgskap by geleenthede, logo op webwerf', min: 5 },
-];
-
-export const faqs: Faq[] = [
-  { q: 'Mag ek eers as gas kom?', a: 'Ja. Nie-lede is welkom by die Koffie-en-Kenmekaar, twee keer as gas, teen die volle prys.' },
-  { q: 'Hoe betaal ek?', a: 'Per debietorder, EFT of jaarliks vooruit met 10% afslag.' },
-  { q: 'Is die Sakekamer polities?', a: 'Nee. Ons is onafhanklik en nie-polities. Ons neem die sakegemeenskap se ervaring, met feite en voorstelle, na die stad.' },
-  { q: 'Is die Sakekamer net vir Afrikaanse besighede?', a: "Ons is tweetalig met 'n Afrikaanse hart, en oop vir elke besigheid in Pretoria." },
 ];
 
 export const joinSteps: JoinStep[] = [

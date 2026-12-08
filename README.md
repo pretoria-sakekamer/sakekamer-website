@@ -44,6 +44,7 @@ npm run build     # type check + static build into dist/
 | `/funksies` | Funksies | `Pages.jsx` (EventsPage) |
 | `/ledegids` | Ledegids | `Pages.jsx` (DirectoryPage) |
 | `/oor-ons` | Oor ons | `Pages.jsx` (AboutPage) |
+| `/vrae` | Vrae (FAQ) | New. Grew out of "Vrae wat lede vra" on Lidmaatskap; questions in `content/faq.ts` |
 
 Each route also exists under `/en/` (for example `/en/lidmaatskap`). Those pages show the Afrikaans content with an "English version coming soon" banner. They are marked `noindex` and left out of the sitemap until the English copy arrives.
 
