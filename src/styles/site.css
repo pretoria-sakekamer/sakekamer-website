@@ -648,3 +648,5 @@
 .photosplit__fig{margin:0}
 .photosplit__img--land{aspect-ratio:3/2}
 @media (max-width:960px){.photosplit__img--land{aspect-ratio:3/2}}
+.widephoto--slim img{height:clamp(200px,28vw,380px);object-position:center 45%}
+.events__photo .photocredit{margin-top:12px}

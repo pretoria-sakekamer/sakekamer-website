@@ -19,6 +19,20 @@ export const photos = {
     by: 'Christina @ wocintechchat.com', byUrl: 'https://unsplash.com/@wocintechchat' + UTM,
     photoUrl: 'https://unsplash.com/photos/LQ1t-8Ms5PY' + UTM,
   },
+  jakarandas: {
+    src: img('https://images.unsplash.com/photo-1713011640773-4fe7314fac27', 2000),
+    alt: "'n Woonstraat vol jakarandas in blom",
+    width: 2000, height: 1328,
+    by: 'Niel de Villiers', byUrl: 'https://unsplash.com/@speedxo' + UTM,
+    photoUrl: 'https://unsplash.com/photos/6uEOhDZyLm0' + UTM,
+  },
+  funksie: {
+    src: img('https://images.unsplash.com/photo-1724866976376-4b217d29a462', 1800),
+    alt: 'Sakelui gesels by \'n netwerkfunksie',
+    width: 1800, height: 1013,
+    by: 'jimylloyd laumain', byUrl: 'https://unsplash.com/@jimylloyd' + UTM,
+    photoUrl: 'https://unsplash.com/photos/Tc1mBpMS-zs' + UTM,
+  },
 } satisfies Record<string, Photo>;
 
 export const unsplashUrl = 'https://unsplash.com/' + UTM;

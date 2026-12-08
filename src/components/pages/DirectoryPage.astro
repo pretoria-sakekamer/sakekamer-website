@@ -2,8 +2,15 @@
 import PageHead from '../sections/PageHead.astro';
 import { Directory } from '../islands/Directory';
 import { localizePath, type Locale } from '../../i18n';
+import { photos } from '@content/photos';
+import PhotoCredit from '../site/PhotoCredit.astro';
+const jk = photos.jakarandas;
 interface Props { lang: Locale }
 const { lang } = Astro.props;
 ---
 <PageHead kicker="Ledegids">Doen sake<br /><i class="em-gold">met mekaar.</i></PageHead>
+<figure class="widephoto widephoto--slim">
+  <img src={jk.src} alt={jk.alt} width={jk.width} height={jk.height} loading="lazy" decoding="async" />
+  <div class="wrap"><PhotoCredit photo={jk}>Pretoria, die Jakarandastad. </PhotoCredit></div>
+</figure>
 <Directory client:load askHref={localizePath('/', lang) + '#vra-die-kamer'} profileBase={localizePath('/ledegids', lang)} />

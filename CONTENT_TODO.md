@@ -124,5 +124,7 @@ There were 31 placeholders, matching the prototype one for one. Some repeat on t
 - **Nuwe teks om te hersien:** Lidmaatskap "'n Handdruk kan 'n kliënt word." en die Funksies-onderskrif "Koffie-en-Kenmekaar: elke maand 'n gasspreker, 'n pilaar en nuwe kontakte."
 - **Unsplash-foto's** (`content/photos.ts`, direk van images.unsplash.com gelaai soos Unsplash vereis, met erkenning aan die fotograaf):
   - Oor ons: Pretoria-panorama met die Uniegebou (Sipho Ndebele).
+  - Ledegids: jakarandalaan (Niel de Villiers).
+  - Funksies: netwerkfunksie (jimylloyd laumain); vervang `event-2.jpg` daar. Vervang met 'n regte Koffie-en-Kenmekaar-foto sodra daar is.
   - Vrae: twee vroue in gesprek, by die nuwe "Jou vraag nie hier nie? Vra 'n mens."-afdeling (Christina @ wocintechchat.com). Hersien dié teks.
 - Ledekolligte moet steeds regte foto's van die lid gebruik, nie voorraadfoto's nie.
