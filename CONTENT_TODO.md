@@ -127,3 +127,10 @@ There were 31 placeholders, matching the prototype one for one. Some repeat on t
   - Vrae: twee sakevroue in 'n vergadering, by die nuwe "Jou vraag nie hier nie? Vra 'n mens."-afdeling (Christina @ wocintechchat.com). Hersien dié teks.
 - Ledekolligte moet steeds regte foto's van die lid gebruik, nie voorraadfoto's nie.
 - **Regte funksiefoto's** (`public/images/funksies/`): die spreker-foto op Lidmaatskap en by die volgende Koffie-en-Kenmekaar op die tuisblad; die volle saal op Funksies en by die Koffie-en-Kenmekaar-artikel. Die ou voorraadfoto's `event-1.jpg` en `event-2.jpg` is verwyder.
+
+## Ou blog oorgedra (Desember 2026)
+
+- Al 34 artikels van https://www.pretoriasake.co.za/blog is na `src/content/nuus/` oorgedra, met die oorspronklike datum, outeur, teks en buiteblad (`public/images/nuus/argief/`). Die teks is onveranderd.
+- Pilare is outomaties toegeken: munisipale en beleidsartikels → SakeStem; ambassades en internasionale vennote → SakeWêreld. Hersien gerus.
+- `vercel.json` stuur ou adresse (`/post/<slug>`, `/blog`) permanent na `/nuus` aan, vir wanneer die domein na die nuwe webwerf skuif.
+- **Hersien:** verskeie ou artikels (2023–2024) is skerp polities (bv. oor ActionSA en mosies van wantroue), terwyl die nuwe webwerf die Sakekamer as nie-polities beskryf. Besluit of hulle bly, as argief gemerk word, of verwyder word (stel `draft: true`).

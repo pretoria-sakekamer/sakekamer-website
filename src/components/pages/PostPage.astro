@@ -20,7 +20,7 @@ const jsonLd = {
   description: d.excerpt,
   datePublished: d.date.toISOString().slice(0, 10),
   inLanguage: 'af',
-  author: { '@type': 'Organization', name: d.author },
+  author: d.author === site.name || d.author === 'Pretoria Sakekamer' ? { '@type': 'Organization', name: d.author } : { '@type': 'Person', name: d.author },
   publisher: { '@type': 'Organization', name: site.name },
   ...(d.image ? { image: new URL(d.image, Astro.site).href } : {}),
 };

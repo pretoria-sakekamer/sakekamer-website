@@ -1,0 +1,199 @@
+{
+  "redirects": [
+    {
+      "source": "/blog",
+      "destination": "/nuus",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:path*",
+      "destination": "/nuus",
+      "permanent": true
+    },
+    {
+      "source": "/post/action-sa-se-wegdraai-n-ernstige-bedreiging-vir-besighede-in-pretoria",
+      "destination": "/nuus/action-sa-se-wegdraai-n-ernstige-bedreiging-vir-besighede-in-pretoria",
+      "permanent": true
+    },
+    {
+      "source": "/post/actionsa-kan-nie-met-pretoria-se-belastingbeursie-vertrou-word-nie-waarsku-pretoria-sakekamer",
+      "destination": "/nuus/actionsa-kan-nie-met-pretoria-se-belastingbeursie-vertrou-word-nie-waarsku-pretoria-sakekamer",
+      "permanent": true
+    },
+    {
+      "source": "/post/actionsa-kies-korrupsie-as-hy-veelparty-alliansie-versaak-pretoria-sakekamer",
+      "destination": "/nuus/actionsa-kies-korrupsie-as-hy-veelparty-alliansie-versaak-pretoria-sakekamer",
+      "permanent": true
+    },
+    {
+      "source": "/post/besigheid-met-nederland-gestruktureerde-toegang-tot-europa",
+      "destination": "/nuus/besigheid-met-nederland-gestruktureerde-toegang-tot-europa",
+      "permanent": true
+    },
+    {
+      "source": "/post/blog-01",
+      "destination": "/nuus/ter-nagedagtenis-dawie-zottie-de-villiers",
+      "permanent": true
+    },
+    {
+      "source": "/post/die-pretoria-sakekamer-is-hier-wees-saam-met-ons-rentmeesters-van-die-stad",
+      "destination": "/nuus/die-pretoria-sakekamer-is-hier-wees-saam-met-ons-rentmeesters-van-die-stad",
+      "permanent": true
+    },
+    {
+      "source": "/post/ernst-roets-n-nuwe-bedeling-vir-suid-afrika",
+      "destination": "/nuus/ernst-roets-n-nuwe-bedeling-vir-suid-afrika",
+      "permanent": true
+    },
+    {
+      "source": "/post/europa-as-strategiese-handelsvennoot",
+      "destination": "/nuus/europa-as-strategiese-handelsvennoot",
+      "permanent": true
+    },
+    {
+      "source": "/post/gemeenskapsveiligheid-in-pretoria-samewerking-en-tegnologie-die-sleutel-tot-n-veiliger-stad",
+      "destination": "/nuus/gemeenskapsveiligheid-in-pretoria-samewerking-en-tegnologie-die-sleutel-tot-n-veiliger-stad",
+      "permanent": true
+    },
+    {
+      "source": "/post/geslaagde-mosie-van-wantroue-n-terugslag-vir-pretoria-pretoria-sakekamer",
+      "destination": "/nuus/geslaagde-mosie-van-wantroue-n-terugslag-vir-pretoria-pretoria-sakekamer",
+      "permanent": true
+    },
+    {
+      "source": "/post/hoe-kan-ek-my-gemeenskap-verbeter-pretoria-sakekamer-bespreek-gemeenskapsgedrewe-inisiatiewe-om-lew",
+      "destination": "/nuus/hoe-kan-ek-my-gemeenskap-verbeter-pretoria-sakekamer-bespreek-gemeenskapsgedrewe-inisiatiewe-om-lew",
+      "permanent": true
+    },
+    {
+      "source": "/post/hoe-wyd-strek-tshwane-se-oorbetalings-pretoria-sakekamer-eis-antwoorde",
+      "destination": "/nuus/hoe-wyd-strek-tshwane-se-oorbetalings-pretoria-sakekamer-eis-antwoorde",
+      "permanent": true
+    },
+    {
+      "source": "/post/ierse-skakels-wat-nuwe-markte-oopmaak",
+      "destination": "/nuus/ierse-skakels-wat-nuwe-markte-oopmaak",
+      "permanent": true
+    },
+    {
+      "source": "/post/italiaanse-samewerking-met-europese-impak",
+      "destination": "/nuus/italiaanse-samewerking-met-europese-impak",
+      "permanent": true
+    },
+    {
+      "source": "/post/mosie-van-wantroue-simptoom-van-nasionale-politiekery-pretoria-sakekamer",
+      "destination": "/nuus/mosie-van-wantroue-simptoom-van-nasionale-politiekery-pretoria-sakekamer",
+      "permanent": true
+    },
+    {
+      "source": "/post/nordiese-vennootskappe-met-langtermyn-waarde",
+      "destination": "/nuus/nordiese-vennootskappe-met-langtermyn-waarde",
+      "permanent": true
+    },
+    {
+      "source": "/post/pretoria-sakekamer-bekommerd-oor-teenstrydighede-in-die-tshwane-metroraad-se-2025-eiendomsbelasting",
+      "destination": "/nuus/pretoria-sakekamer-bekommerd-oor-teenstrydighede-in-die-tshwane-metroraad-se-2025-eiendomsbelasting",
+      "permanent": true
+    },
+    {
+      "source": "/post/pretoria-sakekamer-doen-n-beroep-om-hervormings-in-tshwane-metroraad-se-finansiële-bestuur-en-diens",
+      "destination": "/nuus/pretoria-sakekamer-doen-n-beroep-om-hervormings-in-tshwane-metroraad-se-finansiele-bestuur-en-diens",
+      "permanent": true
+    },
+    {
+      "source": "/post/pretoria-sakekamer-doen-n-beroep-om-hervormings-in-tshwane-metroraad-se-finansi%C3%ABle-bestuur-en-diens",
+      "destination": "/nuus/pretoria-sakekamer-doen-n-beroep-om-hervormings-in-tshwane-metroraad-se-finansiele-bestuur-en-diens",
+      "permanent": true
+    },
+    {
+      "source": "/post/pretoria-sakekamer-en-tshwane-metroraad-gaan-samewerkingsooreenkoms-sluit",
+      "destination": "/nuus/pretoria-sakekamer-en-tshwane-metroraad-gaan-samewerkingsooreenkoms-sluit",
+      "permanent": true
+    },
+    {
+      "source": "/post/pretoria-sakekamer-kap-randwater-oor-boelietaktiek-om-voorgeskrewe-interdepartementele-geskilproses",
+      "destination": "/nuus/pretoria-sakekamer-kap-randwater-oor-boelietaktiek-om-voorgeskrewe-interdepartementele-geskilproses",
+      "permanent": true
+    },
+    {
+      "source": "/post/pretoria-sakekamer-lewer-kommentaar-oor-die-tshwane-aansuiweringsbegroting",
+      "destination": "/nuus/pretoria-sakekamer-lewer-kommentaar-oor-die-tshwane-aansuiweringsbegroting",
+      "permanent": true
+    },
+    {
+      "source": "/post/pretoria-sakekamer-nader-stadsbestuur-nadat-allokering-van-koopkragbetalings-agter-raak",
+      "destination": "/nuus/pretoria-sakekamer-nader-stadsbestuur-nadat-allokering-van-koopkragbetalings-agter-raak",
+      "permanent": true
+    },
+    {
+      "source": "/post/pretoria-sakekamer-oor-national-shutdown-neem-standpunt-in-bly-oop",
+      "destination": "/nuus/pretoria-sakekamer-oor-national-shutdown-neem-standpunt-in-bly-oop",
+      "permanent": true
+    },
+    {
+      "source": "/post/pretoria-sakekamer-stel-publiek-private-vennootskap-voor-om-wonderboom-lughawe-se-toekoms-te-verseke",
+      "destination": "/nuus/pretoria-sakekamer-stel-publiek-private-vennootskap-voor-om-wonderboom-lughawe-se-toekoms-te-verseke",
+      "permanent": true
+    },
+    {
+      "source": "/post/pretoria-sakekamer-versoek-skakelforum-met-tshwane-bestuur-n-belangrike-eerste-stap-tot-deursigt",
+      "destination": "/nuus/pretoria-sakekamer-versoek-skakelforum-met-tshwane-bestuur-n-belangrike-eerste-stap-tot-deursigt",
+      "permanent": true
+    },
+    {
+      "source": "/post/pretoria-sakekamer-verwelkom-adjunkminister-samantha-graham-mar%C3%A9-by-kragdag-ekspo",
+      "destination": "/nuus/pretoria-sakekamer-verwelkom-adjunkminister-samantha-graham-mare-by-kragdag-ekspo",
+      "permanent": true
+    },
+    {
+      "source": "/post/pretoria-sakekamer-verwelkom-adjunkminister-samantha-graham-maré-by-kragdag-ekspo",
+      "destination": "/nuus/pretoria-sakekamer-verwelkom-adjunkminister-samantha-graham-mare-by-kragdag-ekspo",
+      "permanent": true
+    },
+    {
+      "source": "/post/pretoria-se-mense-sy-sport-en-sy-sakeleiers-saam-bou-ons-kultuur-karakter-en-groei",
+      "destination": "/nuus/pretoria-se-mense-sy-sport-en-sy-sakeleiers-saam-bou-ons-kultuur-karakter-en-groei",
+      "permanent": true
+    },
+    {
+      "source": "/post/sakekamers-kan-orde-in-die-plaaslike-ekonomie-herstel",
+      "destination": "/nuus/sakekamers-kan-orde-in-die-plaaslike-ekonomie-herstel",
+      "permanent": true
+    },
+    {
+      "source": "/post/toerisme-in-pretoria-bou-op-ons-bates-skep-nuwe-moontlikhede",
+      "destination": "/nuus/toerisme-in-pretoria-bou-op-ons-bates-skep-nuwe-moontlikhede",
+      "permanent": true
+    },
+    {
+      "source": "/post/tshwane-burgemeester-moet-sekerheid-bied-rondom-salarisverhogings",
+      "destination": "/nuus/tshwane-burgemeester-moet-sekerheid-bied-rondom-salarisverhogings",
+      "permanent": true
+    },
+    {
+      "source": "/post/vernuwende-leierskap-en-amerikaanse-perspektief",
+      "destination": "/nuus/vernuwende-leierskap-en-amerikaanse-perspektief",
+      "permanent": true
+    },
+    {
+      "source": "/post/waarom-verhoudings-die-ware-dryfkrag-agter-besigheidsgroei-is",
+      "destination": "/nuus/waarom-verhoudings-die-ware-dryfkrag-agter-besigheidsgroei-is",
+      "permanent": true
+    },
+    {
+      "source": "/post/wahl-bartmann-waarsku-psira-se-voorgestelde-re%C3%ABls-gaan-misdaadvegters-ontwapen",
+      "destination": "/nuus/wahl-bartmann-waarsku-psira-se-voorgestelde-reels-gaan-misdaadvegters-ontwapen",
+      "permanent": true
+    },
+    {
+      "source": "/post/wahl-bartmann-waarsku-psira-se-voorgestelde-reëls-gaan-misdaadvegters-ontwapen",
+      "destination": "/nuus/wahl-bartmann-waarsku-psira-se-voorgestelde-reels-gaan-misdaadvegters-ontwapen",
+      "permanent": true
+    },
+    {
+      "source": "/post/water-en-rioolkrisis-in-klerksoord-versleg-ondanks-noodkontrak-van-r17miljoen-om-herstelwerk-te-do",
+      "destination": "/nuus/water-en-rioolkrisis-in-klerksoord-versleg-ondanks-noodkontrak-van-r17miljoen-om-herstelwerk-te-do",
+      "permanent": true
+    }
+  ]
+}
