@@ -26,7 +26,7 @@ export const stats: Stat[] = [
   { value: ph('#'), label: 'sakeprobleme opgelos deur Vra die Kamer' },
   { value: ph('#'), label: 'verwysings tussen lede' },
   { value: ph('#'), label: 'ledekolligte gepubliseer' },
-  { value: '12', label: 'Koffie-en-Kenmekaars per jaar' },
+  { value: '10', label: 'Koffie-en-Kenmekaars per jaar' },
 ];
 
 export const aboutLayers: AboutLayer[] = [

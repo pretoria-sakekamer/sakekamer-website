@@ -6,8 +6,8 @@ export const nav: NavItem[] = [
   { key: 'lidmaatskap', label: 'Lidmaatskap', slug: '/lidmaatskap' },
   { key: 'funksies', label: 'Funksies', slug: '/funksies' },
   { key: 'ledegids', label: 'Ledegids', slug: '/ledegids' },
-  { key: 'nuus', label: 'Nuus', slug: '/nuus' },
   { key: 'oor', label: 'Oor ons', slug: '/oor-ons' },
+  { key: 'nuus', label: 'Nuus', slug: '/nuus' },
   { key: 'vrae', label: 'Vrae', slug: '/vrae' },
 ];
 
