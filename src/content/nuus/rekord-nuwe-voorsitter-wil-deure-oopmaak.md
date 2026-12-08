@@ -5,6 +5,7 @@ kind: artikel
 excerpt: "Rekord het met Janhendrik Oosthuizen, die Sakekamer se nuwe voorsitter, gesels oor sy visie: tasbare waarde vir lede, meer sigbaarheid vir Pretoria se besighede en 'n sakegemeenskap wat verantwoordelikheid neem."
 image: /images/nuus/rekord-nuwe-voorsitter.webp
 imageAlt: "Janhendrik Oosthuizen, voorsitter van die Pretoria Sakekamer, met die aanhaling: 'n Sakekamer is net so sterk as die verskil wat dit in sy lede se besighede maak."
+featured: true
 ---
 
 Die gemeenskapskoerant Rekord het op 1 November 2026 'n onderhoud met Janhendrik Oosthuizen, die nuwe voorsitter van die Pretoria Sakekamer, gepubliseer. Die artikel, *Nuwe Sakekamerleier wil deure oopmaak vir Pretoria*, skets sy visie vir die volgende fase van die Sakekamer.
