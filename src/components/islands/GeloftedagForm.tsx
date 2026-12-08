@@ -2,7 +2,6 @@ import { useRef, useState, type SyntheticEvent } from 'react';
 import { Button } from '../ds/core/Button';
 import { Icon } from '../ds/core/Icon';
 import { Input } from '../ds/forms/Input';
-import { Textarea } from '../ds/forms/Textarea';
 import { Checkbox } from '../ds/forms/Checkbox';
 import { email as validateEmail, HONEYPOT, isPhone, required } from '../../lib/forms';
 import { emailHref, whatsappHref } from '../../lib/geloftedag';
@@ -10,12 +9,12 @@ import { emailHref, whatsappHref } from '../../lib/geloftedag';
 type Errors = Partial<Record<'name' | 'phone' | 'email' | 'consent', string>>;
 
 /**
- * Geloftedag interest form: name, business, cellphone, email, optional message and POPIA consent.
+ * Geloftedag interest form: name, business, cellphone, email and POPIA consent.
  * Posts to /api/geloftedag (Vercel Function → Resend e-mails + Google Sheet).
  * If the server cannot take the entry, the visitor is offered WhatsApp and e-mail instead.
  */
 export function GeloftedagForm() {
-  const [f, setF] = useState({ name: '', business: '', phone: '', email: '', message: '' });
+  const [f, setF] = useState({ name: '', business: '', phone: '', email: '' });
   const [consent, setConsent] = useState(false);
   const [errors, setErrors] = useState<Errors>({});
   const [state, setState] = useState<'idle' | 'sending' | 'done' | 'failed'>('idle');
@@ -62,12 +61,11 @@ export function GeloftedagForm() {
       <h3 className="gd-form__h" id="gd-form-h">Ek stel belang om lid te word</h3>
       <div className="form-stack">
         <Input label="Naam en van" required autoComplete="name" value={f.name} onChange={set('name')} error={errors.name} />
-        <Input label="Besigheid" hint="Opsioneel" autoComplete="organization" value={f.business} onChange={set('business')} />
+        <Input label="Besigheid" autoComplete="organization" value={f.business} onChange={set('business')} />
         <div className="gd-form__two">
           <Input label="Selfoon" required type="tel" inputMode="tel" autoComplete="tel" placeholder="082 123 4567" value={f.phone} onChange={set('phone')} error={errors.phone} />
           <Input label="E-pos" required type="email" autoComplete="email" placeholder="naam@besigheid.co.za" value={f.email} onChange={set('email')} error={errors.email} />
         </div>
-        <Textarea label="Waarmee kan ons jou help?" hint="Opsioneel" rows={3} value={f.message} onChange={set('message')} />
         <input ref={hp} className="hp" type="text" name={HONEYPOT} tabIndex={-1} autoComplete="off" aria-hidden="true" />
         <div>
           <Checkbox checked={consent} onChange={e => setConsent(e.target.checked)}
@@ -85,7 +83,7 @@ export function GeloftedagForm() {
       <div className="gd-form__or">
         <span>Of gesels sommer dadelik:</span>
         <div className="gd-form__alt">
-          <Button variant="secondary" iconLeft="message-circle" href={whatsappHref}>WhatsApp</Button>
+          <Button variant="secondary" iconLeft="message-circle" href={whatsappHref} className="gd-wa">WhatsApp</Button>
           <Button variant="secondary" iconLeft="mail" href={emailHref}>E-pos</Button>
         </div>
       </div>

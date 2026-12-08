@@ -21,7 +21,7 @@ const MIN_FILL_MS = 2500;
 const DEFAULT_TO = 'admin@pretoriasake.co.za';
 const DEFAULT_FROM = 'Pretoria Sakekamer <admin@pretoriasake.co.za>';
 
-interface Entry { name: string; business: string; phone: string; email: string; message: string }
+interface Entry { name: string; business: string; phone: string; email: string }
 
 const json = (status: number, body: Record<string, unknown>) =>
   new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
@@ -56,7 +56,7 @@ function notificationHtml(e: Entry, when: string) {
   const row = (k: string, v: string) => `<tr><td style="padding:6px 16px 6px 0;color:#6b6b7b">${k}</td><td style="padding:6px 0"><b>${esc(v || '—')}</b></td></tr>`;
   return `<div style="font-family:Arial,sans-serif;color:#0E1030">
 <h2 style="margin:0 0 12px">Nuwe belangstelling: Geloftedag</h2>
-<table style="border-collapse:collapse">${row('Naam', e.name)}${row('Besigheid', e.business)}${row('Selfoon', e.phone)}${row('E-pos', e.email)}${row('Boodskap', e.message)}${row('Ontvang', when)}</table>
+<table style="border-collapse:collapse">${row('Naam', e.name)}${row('Besigheid', e.business)}${row('Selfoon', e.phone)}${row('E-pos', e.email)}${row('Ontvang', when)}</table>
 <p style="color:#6b6b7b;font-size:13px">Antwoord op hierdie e-pos om ${esc(e.name)} direk te kontak. Die inskrywing is ook in die Google Sheet.</p></div>`;
 }
 
@@ -81,7 +81,6 @@ export async function POST(request: Request): Promise<Response> {
     business: clean(body.business, 160),
     phone: clean(body.phone, 40),
     email: clean(body.email, 160).toLowerCase(),
-    message: clean(body.message, 2000),
   };
   if (!e.name || !PHONE.test(e.phone) || !EMAIL.test(e.email) || body.consent !== true) return json(422, { ok: false, error: 'invalid' });
 

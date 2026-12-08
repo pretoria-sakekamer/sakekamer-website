@@ -712,3 +712,5 @@ figure.post__imgwrap{margin-bottom:0}
 .gd-form .form-stack{grid-template-columns:minmax(0,1fr)}
 .gd-form .ds-btn--full{white-space:normal;text-align:center;height:auto;min-height:56px;padding-top:12px;padding-bottom:12px;line-height:1.3}
 .gd-hero__p{margin-bottom:48px}
+.gd-form .gd-wa{--btn-bg:#25D366;--btn-fg:#fff;--btn-bd:#25D366}
+.gd-form .gd-wa:hover{--btn-bg:#1DA851;--btn-bd:#1DA851;--btn-fg:#fff}

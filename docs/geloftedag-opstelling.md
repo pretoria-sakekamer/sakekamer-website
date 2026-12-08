@@ -20,7 +20,7 @@ Tot dit opgestel is, kry besoekers 'n foutboodskap met die WhatsApp- en e-poskno
 
 ```js
 const GEHEIM = 'VERANDER-MY-NA-N-LANG-GEHEIME-WOORD';
-const KOPPE = ['Ontvang', 'Naam', 'Besigheid', 'Selfoon', 'E-pos', 'Boodskap', 'Bron', 'Gekontak?', 'Notas'];
+const KOPPE = ['Ontvang', 'Naam', 'Besigheid', 'Selfoon', 'E-pos', 'Bron', 'Gekontak?', 'Notas'];
 
 function doPost(e) {
   const out = (o) => ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
@@ -33,8 +33,8 @@ function doPost(e) {
     const sh = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
     if (sh.getLastRow() === 0) { sh.appendRow(KOPPE); sh.setFrozenRows(1); sh.getRange(1, 1, 1, KOPPE.length).setFontWeight('bold'); }
     // Voorvoegsel ' hou selfoonnommers soos 082… (anders vee Sheets die 0 uit).
-    sh.appendRow([d.when, d.name, d.business, "'" + d.phone, d.email, d.message, d.source, false, '']);
-    sh.getRange(sh.getLastRow(), 8).insertCheckboxes();
+    sh.appendRow([d.when, d.name, d.business, "'" + d.phone, d.email, d.source, false, '']);
+    sh.getRange(sh.getLastRow(), 7).insertCheckboxes();
   } finally { lock.releaseLock(); }
   return out({ ok: true });
 }
