@@ -61,8 +61,11 @@ export function GeloftedagForm() {
   }
 
   return (
+    <div className="gd-side">
     <form className="gd-form" onSubmit={onSubmit} noValidate aria-labelledby="gd-form-h">
+      <div className="gd-form__step">Opsie 1 · Vul die vorm in</div>
       <h3 className="gd-form__h" id="gd-form-h">Ek stel belang om lid te word</h3>
+      <p className="gd-form__intro">Vul jou besonderhede in en klik op <b>Stuur my besonderhede</b> onderaan. Ons kontak jou dan persoonlik.</p>
       <div className="form-stack">
         <Input label="Naam en van" required autoComplete="name" value={f.name} onChange={set('name')} error={errors.name} />
         <Input label="Besigheid" required autoComplete="organization" value={f.business} onChange={set('business')} error={errors.business} />
@@ -78,19 +81,23 @@ export function GeloftedagForm() {
           {errors.consent && <p className="gd-form__err" role="alert">{errors.consent}</p>}
         </div>
         {state === 'failed' && (
-          <p className="gd-form__err" role="alert">Jammer, ons kon nie jou besonderhede stuur nie. Probeer weer, of stuur vir ons 'n WhatsApp of e-pos hieronder.</p>
+          <p className="gd-form__err" role="alert">Jammer, ons kon nie jou besonderhede stuur nie. Probeer weer, of gebruik opsie 2 hieronder: WhatsApp of e-pos.</p>
         )}
-        <Button type="submit" variant="navy" size="lg" fullWidth disabled={state === 'sending'}>
-          {state === 'sending' ? 'Stuur…' : 'Ek stel belang om lid te word'}
+        <Button type="submit" variant="navy" size="lg" fullWidth iconRight="arrow-right" disabled={state === 'sending'}>
+          {state === 'sending' ? 'Stuur…' : 'Stuur my besonderhede'}
         </Button>
       </div>
-      <div className="gd-form__or">
-        <span>Of gesels sommer dadelik:</span>
-        <div className="gd-form__alt">
-          <Button variant="secondary" iconLeft="message-circle" href={whatsappHref} className="gd-wa">WhatsApp</Button>
-          <Button variant="secondary" iconLeft="mail" href={emailHref}>E-pos</Button>
-        </div>
-      </div>
     </form>
+    <div className="gd-or" aria-hidden="true"><span>of</span></div>
+    <section className="gd-alt" aria-labelledby="gd-alt-h">
+      <div className="gd-form__step">Opsie 2 · Kontak ons self</div>
+      <h3 className="gd-alt__h" id="gd-alt-h">Verkies jy om nie die vorm in te vul nie?</h3>
+      <p className="gd-alt__p">Stuur vir ons eerder 'n WhatsApp of e-pos. Hierdie knoppies stuur <b>nie</b> die vorm nie: hulle maak WhatsApp of jou e-pos oop met 'n boodskap wat reeds vir jou geskryf is.</p>
+      <div className="gd-alt__btns">
+        <Button variant="secondary" iconLeft="message-circle" href={whatsappHref} className="gd-wa">WhatsApp ons</Button>
+        <Button variant="secondary" iconLeft="mail" href={emailHref} className="gd-mail">Stuur 'n e-pos</Button>
+      </div>
+    </section>
+    </div>
   );
 }
