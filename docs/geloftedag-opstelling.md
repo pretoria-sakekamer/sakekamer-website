@@ -47,7 +47,7 @@ function doPost(e) {
 
 ## 3. Vercel-omgewingsveranderlikes
 
-In die Vercel-projek van die tydelike webwerf (en die volle webwerf): **Settings → Environment Variables**, vir *Production* (en *Preview*):
+Die tydelike webwerf loop op die aparte Vercel-projek **sakekamer-tydelik** (Production Branch: `tydelik`). In daardie projek: **Settings → Environment Variables**, vir *Production* (en *Preview*):
 
 | Naam | Waarde |
 | --- | --- |
