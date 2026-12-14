@@ -13,11 +13,16 @@ export const geloftedagBenefits = [
   'Sigbaarheid vir jou besigheid',
 ];
 
-const PREFILLED = "Goeie dag! Ek het die Pretoria Sakekamer se advertensie in die Geloftedag-program gesien en stel belang om lid te word. Kontak my asseblief.";
+const INTRO = "Goeiedag!\n\nEk het die Pretoria Sakekamer se advertensie in die Geloftedag-program gesien en stel belang om lid te word.\n\nKontak my asseblief.";
+
+/** WhatsApp already shows the sender's number, so it asks for name, business and e-mail. */
+const WHATSAPP_TEXT = INTRO + "\nNaam:\nBesigheid:\nE-pos:";
+/** E-mail already shows the sender's address, so it asks for name, business and cellphone. */
+const EMAIL_TEXT = INTRO + "\nNaam:\nBesigheid:\nSelfoon:";
 
 /** 063 952 1341 → 27639521341 for wa.me links. */
 const waNumber = '27' + contact.phone.replace(/\D/g, '').replace(/^0/, '');
 
-export const whatsappHref = `https://wa.me/${waNumber}?text=${encodeURIComponent(PREFILLED)}`;
+export const whatsappHref = `https://wa.me/${waNumber}?text=${encodeURIComponent(WHATSAPP_TEXT)}`;
 export const emailHref =
-  `mailto:${contact.email}?subject=${encodeURIComponent('Belangstelling in lidmaatskap (Geloftedag)')}&body=${encodeURIComponent(PREFILLED + '\n\nNaam:\nBesigheid:\nSelfoon:')}`;
+  `mailto:${contact.email}?subject=${encodeURIComponent('Belangstelling in lidmaatskap (Geloftedag)')}&body=${encodeURIComponent(EMAIL_TEXT)}`;
