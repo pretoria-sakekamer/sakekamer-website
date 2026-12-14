@@ -41,6 +41,9 @@ export function GeloftedagForm() {
         body: JSON.stringify({ ...f, consent, [HONEYPOT]: hp.current?.value ?? '', elapsedMs: Date.now() - openedAt.current }),
       });
       setState(res.ok ? 'done' : 'failed');
+      // GA4 key event (only when Analytics.astro loaded gtag).
+      const gtag = (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag;
+      if (res.ok) gtag?.('event', 'generate_lead', { form_name: 'geloftedag', link_location: location.pathname });
     } catch {
       setState('failed');
     }

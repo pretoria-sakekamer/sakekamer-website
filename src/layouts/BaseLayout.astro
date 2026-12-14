@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import Masthead from '../components/site/Masthead.astro';
 import SiteFooter from '../components/site/SiteFooter.astro';
+import Analytics from '../components/site/Analytics.astro';
 import { GlobalUI } from '../components/islands/GlobalUI';
 import { Placeholder } from '../components/site/Placeholder';
 import { site } from '@content/site';
@@ -51,6 +52,7 @@ const isEnScaffold = lang !== defaultLocale;
     <meta property="og:image" content={ogImage} />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="sitemap" href="/sitemap-index.xml" />
+    <Analytics />
   </head>
   <body>
     <Masthead lang={lang} />
