@@ -87,7 +87,10 @@ export async function POST(request: Request): Promise<Response> {
   const env = process.env;
   const key = env.RESEND_API_KEY;
   const sheetUrl = env.SHEETS_WEBHOOK_URL;
-  if (!key && !sheetUrl) return json(503, { ok: false, error: 'not-configured' });
+  if (!key && !sheetUrl) {
+    console.error('[geloftedag] neither RESEND_API_KEY nor SHEETS_WEBHOOK_URL is set');
+    return json(503, { ok: false, error: 'not-configured' });
+  }
 
   const from = env.GELOFTEDAG_FROM || DEFAULT_FROM;
   const to = (env.GELOFTEDAG_TO || DEFAULT_TO).split(',').map(s => s.trim()).filter(Boolean);
@@ -97,6 +100,10 @@ export async function POST(request: Request): Promise<Response> {
     sheetUrl ? appendToSheet(sheetUrl, env.SHEETS_WEBHOOK_SECRET || '', e, when) : Promise.resolve(false),
     key ? sendEmail(key, { from, to, reply_to: e.email, subject: `Geloftedag: ${e.name} (${e.business})`, html: notificationHtml(e, when) }) : Promise.resolve(false),
   ]);
+  if (!sheetUrl) console.error('[geloftedag] Sheet: SHEETS_WEBHOOK_URL is not set');
+  if (!key) console.error('[geloftedag] Resend: RESEND_API_KEY is not set');
+  if (sheet.status === 'rejected') console.error('[geloftedag] Sheet error', String(sheet.reason));
+  if (notify.status === 'rejected') console.error('[geloftedag] Resend error', String(notify.reason));
   const stored = (sheet.status === 'fulfilled' && sheet.value) || (notify.status === 'fulfilled' && notify.value);
   if (!stored) return json(502, { ok: false, error: 'delivery-failed' });
 
