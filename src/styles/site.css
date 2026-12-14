@@ -725,3 +725,4 @@ figure.post__imgwrap{margin-bottom:0}
 .gd-alt .gd-mail{--btn-bg:#fff;--btn-fg:var(--navy-900);--btn-bd:var(--navy-900)}
 @media (max-width:600px){.gd-alt{padding:22px 20px}}
 .gd-alt .gd-wa:hover{--btn-bg:#1DA851;--btn-bd:#1DA851;--btn-fg:#fff}
+.gd-main__p--next{margin-top:16px}
