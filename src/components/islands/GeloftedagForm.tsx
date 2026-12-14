@@ -90,9 +90,9 @@ export function GeloftedagForm() {
     </form>
     <div className="gd-or" aria-hidden="true"><span>of</span></div>
     <section className="gd-alt" aria-labelledby="gd-alt-h">
-      <div className="gd-form__step">Opsie 2 · Kontak ons self</div>
-      <h3 className="gd-alt__h" id="gd-alt-h">Verkies jy om nie die vorm in te vul nie?</h3>
-      <p className="gd-alt__p">Stuur vir ons eerder 'n WhatsApp of e-pos. Hierdie knoppies stuur <b>nie</b> die vorm nie: hulle maak WhatsApp of jou e-pos oop met 'n boodskap wat reeds vir jou geskryf is.</p>
+      <div className="gd-form__step">Opsie 2 · Kontak ons direk</div>
+      <h3 className="gd-alt__h" id="gd-alt-h">Verkies jy om op ander maniere met ons kontak te maak?</h3>
+      <p className="gd-alt__p">Jy kan ook kontak maak deur WhatsApp of e-pos. Gebruik die onderstaande knoppies om 'n WhatsApp of jou e-pos oop te maak met 'n boodskap wat reeds vir jou geskryf is.</p>
       <div className="gd-alt__btns">
         <Button variant="secondary" iconLeft="message-circle" href={whatsappHref} className="gd-wa">WhatsApp ons</Button>
         <Button variant="secondary" iconLeft="mail" href={emailHref} className="gd-mail">Stuur 'n e-pos</Button>
