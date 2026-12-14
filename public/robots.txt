@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.pretoriasake.co.za/sitemap-index.xml

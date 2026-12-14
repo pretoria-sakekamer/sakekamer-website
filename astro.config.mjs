@@ -4,7 +4,7 @@ import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://pretoriasake.co.za',
+  site: 'https://www.pretoriasake.co.za',
   integrations: [
     react(),
     // /en/ pages are noindex scaffolding until the English copy exists — keep them out of the sitemap.
